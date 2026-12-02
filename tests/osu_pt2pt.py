@@ -61,26 +61,30 @@ TOPOLOGY = {
     },
 }
 
-# Reference values (mean of repeated runs) per system, benchmark, placement.
-# Aion values: first measurements with the prebuilt module, 2 Dec 2026.
-# TODO: replace with the mean of repeated runs and add Iris values.
+# Reference values per system, benchmark and placement:
+#     placement: (reference value, allowed relative deviation)
+# Aion values: first measurements, 2 Dec 2026, default tolerance 15 %.
+# TODO: replace with the output of scripts/analyze_results.py
+#       (results/suggested_references.txt) after the repeated runs.
 REFERENCES = {
     'aion': {
         'latency': {
-            'same_l3': 0.57, 'same_numa': 2.25, 'cross_numa': 2.31,
-            'cross_socket': 3.77, 'inter_node': 3.9,
+            'same_l3':      (0.57, 0.15),
+            'same_numa':    (2.25, 0.15),
+            'cross_numa':   (2.31, 0.15),
+            'cross_socket': (3.77, 0.15),
+            'inter_node':   (3.9, 0.15),
         },
         'bw': {
-            'same_l3': 14664, 'same_numa': 11715, 'cross_numa': 12033,
-            'cross_socket': 9534, 'inter_node': 12000,
+            'same_l3':      (14664, 0.15),
+            'same_numa':    (11715, 0.15),
+            'cross_numa':   (12033, 0.15),
+            'cross_socket': (9534, 0.15),
+            'inter_node':   (12000, 0.15),
         },
     },
     'iris': {'latency': {}, 'bw': {}},
 }
-
-# Allowed relative deviation from the reference (refined from the
-# run-to-run variability measured in the report).
-TOLERANCE = {'latency': 0.15, 'bw': 0.15}
 
 
 # --------------------------------------------------------------------------
@@ -233,7 +237,7 @@ class OSUPt2PtBase(rfm.RunOnlyRegressionTest):
         partition = self.current_partition.name
         ref = REFERENCES[system][self.benchmark].get(self.placement)
         if ref is not None:
-            tol = TOLERANCE[self.benchmark]
+            ref, tol = ref
             self.reference = {
                 f'{system}:{partition}': {
                     self.benchmark: (ref, -tol, tol, unit)
