@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/bash -l
 # Run the OSU point-to-point regression tests on one ULHPC cluster.
 #
 # Usage (from an access node, inside this repository):
