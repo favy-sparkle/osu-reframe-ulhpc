@@ -9,6 +9,7 @@
 #   sbatch submit.sh aion -n OSUModuleTest
 #
 #SBATCH --job-name=osu-reframe
+#SBATCH --export=NONE
 #SBATCH --partition=batch
 #SBATCH --qos=normal
 #SBATCH --nodes=1
