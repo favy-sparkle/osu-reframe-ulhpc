@@ -1,0 +1,4 @@
+stage/
+output/
+*.log
+__pycache__/
