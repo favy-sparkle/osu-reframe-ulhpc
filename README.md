@@ -12,20 +12,28 @@ From an access node of the cluster you want to test:
 ```bash
 git clone <this-repo-url> osu-reframe
 cd osu-reframe
-./run.sh aion        # or: ./run.sh iris
+sbatch submit.sh aion        # on Aion   (use: sbatch submit.sh iris on Iris)
 ```
 
-`run.sh` loads `env/testing/2025a` and ReFrame 4.8.4, then runs every test.
-Results are printed as a performance report and stored in
-`perflogs/<system>/batch/` and `reports/*.json`.
+On ULHPC the `module` command is only available on compute nodes, so
+`submit.sh` starts a small 1-core driver job that loads
+`env/testing/2025a` + ReFrame 4.8.4 and runs every test; ReFrame then
+submits one exclusive job per benchmark. Follow progress with
+`tail -f reports/driver-<jobid>.out`.
 
-Run a subset:
+Results: the performance report at the end of `reports/driver-<jobid>.out`,
+`reports/run-*.json`, and `perflogs/<system>/batch/*.log`.
+
+Run a subset (extra options are passed to ReFrame):
 
 ```bash
-./run.sh aion -n OSUModuleTest                 # only the prebuilt module
-./run.sh aion -n 'OSU.*latency'                # only latency tests
-./run.sh aion -n 'OSUGenericTest.*inter_node'  # one source, one placement
+sbatch submit.sh aion -n OSUModuleTest                 # only the prebuilt module
+sbatch submit.sh aion -n 'OSU.*latency'                # only latency tests
+sbatch submit.sh aion -n 'OSUGenericTest.*inter_node'  # one source, one placement
 ```
+
+Interactively, from inside an allocation:
+`salloc -p interactive --qos debug -t 2:00:00 -c 1` then `./run.sh aion`.
 
 ## Test matrix
 
@@ -64,12 +72,16 @@ nodes are requested `--exclusive` so other jobs do not disturb the result.
 Each source has its own build fixture, so a failing build only affects
 its own tests. Builds run once per session on a compute node.
 
+Every job prints `OSU binary: <path>` and the sanity check verifies the
+path, so each result is guaranteed to come from the intended source.
+
 ## Repository layout
 
 ```
 config/ulhpc.py        ReFrame configuration (systems, environment, perflogs)
 tests/osu_pt2pt.py     The tests: topology, references, fixtures, run tests
-run.sh                 One-command launcher
+submit.sh              One-command batch launcher (sbatch submit.sh aion|iris)
+run.sh                 Runs ReFrame (used by submit.sh, or inside salloc)
 reports/               JSON run reports (one per run)
 perflogs/              Performance logs written by ReFrame
 ```

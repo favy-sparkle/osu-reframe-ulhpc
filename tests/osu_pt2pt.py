@@ -15,6 +15,7 @@ never affects the tests of the other two.
 """
 
 import os
+import re
 
 import reframe as rfm
 import reframe.utility.sanity as sn
@@ -23,6 +24,8 @@ import reframe.utility.sanity as sn
 OSU_VERSION = '7.5'
 OSU_TARBALL = f'osu-micro-benchmarks-{OSU_VERSION}.tar.gz'
 OSU_URL = f'https://mvapich.cse.ohio-state.edu/download/mvapich/{OSU_TARBALL}'
+SYSTEM_MODULE = 'perf/OSU-Micro-Benchmarks/7.5-gompi-2025a'
+EB_MODULE = SYSTEM_MODULE      # same name, but installed in our stage dir
 
 # One message size per benchmark, as required by the project.
 MESSAGE_SIZE = {'latency': 8192, 'bw': 1048576}
@@ -136,11 +139,13 @@ class build_osu_easybuild(rfm.CompileOnlyRegressionTest):
         self.build_system.easyconfigs = [
             f'OSU-Micro-Benchmarks-{OSU_VERSION}-gompi-2025a.eb'
         ]
-        # Use the ULHPC module naming scheme so the existing
-        # toolchain/gompi/2025a module is recognised as installed and
-        # only OSU itself gets built.
+        # * CategorizedModuleNamingScheme: the existing toolchain/gompi/2025a
+        #   module is recognised as installed, so only OSU itself is built.
+        # * --rebuild: OSU 7.5 is already installed system-wide; without this
+        #   EasyBuild would skip it ("already installed") and build nothing.
         self.build_system.options = [
             '--robot',
+            '--rebuild',
             '--module-naming-scheme=CategorizedModuleNamingScheme',
         ]
         self.build_system.max_concurrency = 8
@@ -162,6 +167,9 @@ class OSUPt2PtBase(rfm.RunOnlyRegressionTest):
     placement = parameter(['same_l3', 'same_numa', 'cross_numa',
                            'cross_socket', 'inter_node'])
     source = variable(str)
+    # Path prefix the OSU binary must come from (checked in sanity) so the
+    # report can prove which of the three sources was actually executed.
+    expected_bin_prefix = variable(str)
 
     valid_systems = ['aion:batch', 'iris:batch']
     valid_prog_environs = ['foss-2025a']
@@ -205,6 +213,9 @@ class OSUPt2PtBase(rfm.RunOnlyRegressionTest):
         return sn.all([
             sn.assert_found(r'# OSU MPI', self.stdout),
             sn.assert_found(rf'^{size}\s+\S+', self.stdout),
+            sn.assert_found(
+                rf'^OSU binary: {re.escape(self.expected_bin_prefix)}',
+                self.stdout),
         ])
 
     @run_before('performance')
@@ -234,11 +245,13 @@ class OSUModuleTest(OSUPt2PtBase):
 
     descr = 'OSU pt2pt, prebuilt module'
     source = 'module'
-    modules = ['perf/OSU-Micro-Benchmarks/7.5-gompi-2025a']
+    modules = [SYSTEM_MODULE]
+    expected_bin_prefix = '/opt/apps/'
 
     @run_before('run')
     def set_executable(self):
         self.executable = f'osu_{self.benchmark}'
+        self.prerun_cmds = [f'echo "OSU binary: $(which {self.executable})"']
 
 
 @rfm.simple_test
@@ -255,6 +268,8 @@ class OSUGenericTest(OSUPt2PtBase):
             self.osu_build.stagedir, self.osu_build.build_prefix,
             'c', 'mpi', 'pt2pt', 'standard', f'osu_{self.benchmark}'
         )
+        self.expected_bin_prefix = self.osu_build.stagedir
+        self.prerun_cmds = [f'echo "OSU binary: {self.executable}"']
 
 
 @rfm.simple_test
@@ -267,8 +282,14 @@ class OSUEasyBuildTest(OSUPt2PtBase):
 
     @run_before('run')
     def set_executable(self):
+        # Our module has the same name as the system one; 'module use'
+        # puts our tree first, so Lmod loads our build. The binary path is
+        # printed and checked in the sanity function to prove it.
         prefix = os.path.join(self.osu_build.stagedir, 'easybuild')
-        modules = ' '.join(self.osu_build.build_system.generated_modules)
-        self.prerun_cmds = [f'module use {prefix}/modules/all',
-                            f'module load {modules}']
+        self.prerun_cmds = [
+            f'module use {prefix}/modules/all',
+            f'module load {EB_MODULE}',
+            f'echo "OSU binary: $(which osu_{self.benchmark})"',
+        ]
         self.executable = f'osu_{self.benchmark}'
+        self.expected_bin_prefix = prefix
