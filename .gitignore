@@ -1,4 +1,4 @@
 stage/
 output/
-*.log
+reframe.log
 __pycache__/
