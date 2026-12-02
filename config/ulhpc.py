@@ -39,6 +39,7 @@ site_configuration = {
                     # CPU generation so references are comparable.
                     'access': ['--partition=batch', '--qos=normal',
                                '--constraint=skylake'],
+                    'env_vars': [['PMIX_MCA_gds', 'hash']],
                     'environs': ['foss-2025a'],
                     'max_jobs': 20,
                 },
