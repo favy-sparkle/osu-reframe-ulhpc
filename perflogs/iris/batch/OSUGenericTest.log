@@ -1,0 +1,7 @@
+job_completion_time|system|partition|source|benchmark|placement|job_nodelist|latency_value|latency_unit|latency_ref|latency_lower_thres|latency_upper_thres
+2026-12-02T19:27:35|iris|batch|generic|latency|same_numa|iris-163|None|us|0|None|None
+2026-12-02T19:28:36|iris|batch|generic|latency|cross_socket|iris-163|None|us|0|None|None
+2026-12-02T19:29:37|iris|batch|generic|bw|same_numa|iris-163|None|MB/s|0|None|None
+2026-12-02T19:31:09|iris|batch|generic|latency|inter_node|iris-141,iris-163|None|us|0|None|None
+2026-12-02T19:31:10|iris|batch|generic|bw|cross_socket|iris-141|None|MB/s|0|None|None
+2026-12-02T19:31:11|iris|batch|generic|bw|inter_node|iris-141,iris-163|None|MB/s|0|None|None

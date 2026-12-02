@@ -1,0 +1,659 @@
+
+Lmod is automatically replacing "env/release/default" with "env/testing/2025a".
+
+[ReFrame Setup]
+  version:           4.8.4
+  command:           '/opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/bin/reframe -C config/ulhpc.py --system iris -c tests/osu_pt2pt.py --performance-report --report-file reports/run-iris-20261202-192232.json -r'
+  launched by:       fgilbert@iris-121
+  working directory: '/mnt/aiongpfs/users/fgilbert/osu-reframe'
+  settings files:    '<builtin>', 'config/ulhpc.py'
+  selected system:   'iris'
+  check search path: '/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py'
+  stage directory:   '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage'
+  output directory:  '/mnt/aiongpfs/users/fgilbert/osu-reframe/output'
+  log files:         '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
+  results database:  [off] '/home/users/fgilbert/.reframe/reports/results.db'
+
+[==========] Running 33 check(s)
+[==========] Started on Wed Dec  2 19:22:34 2026+0100
+
+[----------] start processing checks
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_l3 /1eb32be8 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 1/33) OSUModuleTest %benchmark=latency %placement=same_l3 /1eb32be8 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_numa /08b037e9 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_numa /c89bd096 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 2/33) OSUModuleTest %benchmark=latency %placement=cross_numa /c89bd096 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_socket /756848a8 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node /cdd34157 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_l3 /d79c4a0d @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 3/33) OSUModuleTest %benchmark=bw %placement=same_l3 /d79c4a0d @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_numa /b233b592 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_numa /c4cd7567 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 4/33) OSUModuleTest %benchmark=bw %placement=cross_numa /c4cd7567 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket /e6563cd6 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node /0f3f27ff @iris:batch+foss-2025a
+[ [32mRUN     [0m ] fetch_osu ~iris /533cc9a4 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] build_osu_easybuild ~iris:batch+foss-2025a /7f59aa48 @iris:batch+foss-2025a
+[ [32m      OK[0m ] ( 5/33) fetch_osu ~iris /533cc9a4 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] build_osu_generic ~iris:batch+foss-2025a /4b898899 @iris:batch+foss-2025a
+[ [31m    FAIL[0m ] ( 6/33) OSUModuleTest %benchmark=latency %placement=same_numa /08b037e9 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_08b037e9'
+[ [31m    FAIL[0m ] ( 7/33) OSUModuleTest %benchmark=latency %placement=cross_socket /756848a8 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_756848a8'
+[ [32m      OK[0m ] ( 8/33) build_osu_generic ~iris:batch+foss-2025a /4b898899 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_l3 /9439becd @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 9/33) OSUGenericTest %benchmark=latency %placement=same_l3 /9439becd @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_numa /01853fc6 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_numa /671b3f26 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (10/33) OSUGenericTest %benchmark=latency %placement=cross_numa /671b3f26 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_socket /f9337642 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=inter_node /b6faf074 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_l3 /14d93286 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (11/33) OSUGenericTest %benchmark=bw %placement=same_l3 /14d93286 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_numa /780a83bb @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_numa /b831a315 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (12/33) OSUGenericTest %benchmark=bw %placement=cross_numa /b831a315 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_socket /a0e78742 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=inter_node /e13d9731 @iris:batch+foss-2025a
+[ [31m    FAIL[0m ] (13/33) OSUModuleTest %benchmark=bw %placement=same_numa /b233b592 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_b233b592'
+[ [31m    FAIL[0m ] (14/33) OSUModuleTest %benchmark=bw %placement=cross_socket /e6563cd6 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_e6563cd6'
+[ [31m    FAIL[0m ] (15/33) OSUGenericTest %benchmark=latency %placement=same_numa /01853fc6 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_01853fc6'
+[ [31m    FAIL[0m ] (16/33) OSUGenericTest %benchmark=latency %placement=cross_socket /f9337642 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_f9337642'
+[ [31m    FAIL[0m ] (17/33) OSUGenericTest %benchmark=bw %placement=same_numa /780a83bb @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_780a83bb'
+[ [32m      OK[0m ] (18/33) build_osu_easybuild ~iris:batch+foss-2025a /7f59aa48 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_l3 /1a2ac079 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (19/33) OSUEasyBuildTest %benchmark=latency %placement=same_l3 /1a2ac079 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_numa /12306598 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_numa /f75dcc4d @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (20/33) OSUEasyBuildTest %benchmark=latency %placement=cross_numa /f75dcc4d @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_socket /ff49251b @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=inter_node /1771dc50 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_l3 /0ae72476 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (21/33) OSUEasyBuildTest %benchmark=bw %placement=same_l3 /0ae72476 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_numa /19e127af @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_numa /e6b25773 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (22/33) OSUEasyBuildTest %benchmark=bw %placement=cross_numa /e6b25773 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_socket /6c9f4b3a @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=inter_node /85eb3969 @iris:batch+foss-2025a
+[ [31m    FAIL[0m ] (23/33) OSUModuleTest %benchmark=latency %placement=inter_node /cdd34157 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_cdd34157'
+[ [31m    FAIL[0m ] (24/33) OSUModuleTest %benchmark=bw %placement=inter_node /0f3f27ff @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_0f3f27ff'
+[ [31m    FAIL[0m ] (25/33) OSUGenericTest %benchmark=latency %placement=inter_node /b6faf074 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_b6faf074'
+[ [31m    FAIL[0m ] (26/33) OSUGenericTest %benchmark=bw %placement=cross_socket /a0e78742 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_a0e78742'
+[ [31m    FAIL[0m ] (27/33) OSUGenericTest %benchmark=bw %placement=inter_node /e13d9731 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_e13d9731'
+[ [31m    FAIL[0m ] (28/33) OSUEasyBuildTest %benchmark=latency %placement=same_numa /12306598 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_12306598'
+[ [31m    FAIL[0m ] (29/33) OSUEasyBuildTest %benchmark=latency %placement=cross_socket /ff49251b @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_ff49251b'
+[ [31m    FAIL[0m ] (30/33) OSUEasyBuildTest %benchmark=latency %placement=inter_node /1771dc50 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_1771dc50'
+[ [31m    FAIL[0m ] (31/33) OSUEasyBuildTest %benchmark=bw %placement=same_numa /19e127af @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_19e127af'
+[ [31m    FAIL[0m ] (32/33) OSUEasyBuildTest %benchmark=bw %placement=cross_socket /6c9f4b3a @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_6c9f4b3a'
+[ [31m    FAIL[0m ] (33/33) OSUEasyBuildTest %benchmark=bw %placement=inter_node /85eb3969 @iris:batch+foss-2025a
+==> test failed during 'sanity': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_85eb3969'
+[----------] all spawned checks have finished
+
+[ [31m FAILED [0m ] Ran 21/33 test case(s) from 33 check(s) (18 failure(s), 12 skipped, 0 aborted)
+[==========] Finished on Wed Dec  2 19:31:19 2026+0100
+============================= SUMMARY OF FAILURES ==============================
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=same_numa (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_08b037e9
+  * Node list: iris-163
+  * Job type: batch job (id=6468116)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /08b037e9 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_latency
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x0000000000408d0e omb_mpi_init()  ???:0
+10 0x00000000004035bc main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004042de _start()  ???:0
+=================================
+srun: error: iris-163: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=cross_socket (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_756848a8
+  * Node list: iris-163
+  * Job type: batch job (id=6468118)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /756848a8 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_latency
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x0000000000408d0e omb_mpi_init()  ???:0
+10 0x00000000004035bc main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004042de _start()  ???:0
+=================================
+srun: error: iris-163: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=inter_node (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_cdd34157
+  * Node list: iris-[141,163]
+  * Job type: batch job (id=6468121)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /cdd34157 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_latency
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x0000000000408d0e omb_mpi_init()  ???:0
+10 0x00000000004035bc main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004042de _start()  ???:0
+=================================
+srun: error: iris-163: task 1: Segmentation fault (core dumped)
+srun: error: iris-141: task 0: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=bw %placement=same_numa (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_b233b592
+  * Node list: iris-163
+  * Job type: batch job (id=6468124)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /b233b592 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_bw
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x000000000040908e omb_mpi_init()  ???:0
+10 0x0000000000403653 main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x000000000040468e _start()  ???:0
+=================================
+srun: error: iris-163: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=bw %placement=cross_socket (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_e6563cd6
+  * Node list: iris-163
+  * Job type: batch job (id=6468127)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /e6563cd6 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_bw
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x000000000040908e omb_mpi_init()  ???:0
+10 0x0000000000403653 main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x000000000040468e _start()  ???:0
+=================================
+srun: error: iris-163: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=bw %placement=inter_node (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_0f3f27ff
+  * Node list: iris-[141,163]
+  * Job type: batch job (id=6468130)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /0f3f27ff -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_bw
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x000000000040908e omb_mpi_init()  ???:0
+10 0x0000000000403653 main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x000000000040468e _start()  ???:0
+=================================
+srun: error: iris-163: task 1: Segmentation fault (core dumped)
+srun: error: iris-141: task 0: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUGenericTest %benchmark=latency %placement=same_numa (run: 1/1)
+  * Description: OSU pt2pt, generic compilation
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_01853fc6
+  * Node list: iris-163
+  * Job type: batch job (id=6468166)
+  * Dependencies (conceptual): ['build_osu_generic_4d92ad70']
+  * Dependencies (actual): [('build_osu_generic_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /01853fc6 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x00000000004083ee omb_mpi_init()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/../../../util/osu_util_mpi.c:682
+10 0x00000000004025bc main()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency.c:58
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004032ee _start()  ???:0
+=================================
+srun: error: iris-163: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUGenericTest %benchmark=latency %placement=cross_socket (run: 1/1)
+  * Description: OSU pt2pt, generic compilation
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_f9337642
+  * Node list: iris-163
+  * Job type: batch job (id=6468167)
+  * Dependencies (conceptual): ['build_osu_generic_4d92ad70']
+  * Dependencies (actual): [('build_osu_generic_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /f9337642 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x00000000004083ee omb_mpi_init()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/../../../util/osu_util_mpi.c:682
+10 0x00000000004025bc main()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency.c:58
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004032ee _start()  ???:0
+=================================
+srun: error: iris-163: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUGenericTest %benchmark=latency %placement=inter_node (run: 1/1)
+  * Description: OSU pt2pt, generic compilation
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_b6faf074
+  * Node list: iris-[141,163]
+  * Job type: batch job (id=6468171)
+  * Dependencies (conceptual): ['build_osu_generic_4d92ad70']
+  * Dependencies (actual): [('build_osu_generic_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /b6faf074 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x00000000004083ee omb_mpi_init()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/../../../util/osu_util_mpi.c:682
+10 0x00000000004025bc main()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency.c:58
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004032ee _start()  ???:0
+=================================
+srun: error: iris-141: task 0: Segmentation fault (core dumped)
+srun: error: iris-163: task 1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUGenericTest %benchmark=bw %placement=same_numa (run: 1/1)
+  * Description: OSU pt2pt, generic compilation
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_780a83bb
+  * Node list: iris-163
+  * Job type: batch job (id=6468172)
+  * Dependencies (conceptual): ['build_osu_generic_4d92ad70']
+  * Dependencies (actual): [('build_osu_generic_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /780a83bb -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x00000000004097ae omb_mpi_init()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/../../../util/osu_util_mpi.c:682
+10 0x0000000000403665 main()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw.c:68
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004046de _start()  ???:0
+=================================
+srun: error: iris-163: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUGenericTest %benchmark=bw %placement=cross_socket (run: 1/1)
+  * Description: OSU pt2pt, generic compilation
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_a0e78742
+  * Node list: iris-141
+  * Job type: batch job (id=6468173)
+  * Dependencies (conceptual): ['build_osu_generic_4d92ad70']
+  * Dependencies (actual): [('build_osu_generic_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /a0e78742 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x00000000004097ae omb_mpi_init()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/../../../util/osu_util_mpi.c:682
+10 0x0000000000403665 main()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw.c:68
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004046de _start()  ???:0
+=================================
+srun: error: iris-141: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUGenericTest %benchmark=bw %placement=inter_node (run: 1/1)
+  * Description: OSU pt2pt, generic compilation
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUGenericTest_e13d9731
+  * Node list: iris-[141,163]
+  * Job type: batch job (id=6468174)
+  * Dependencies (conceptual): ['build_osu_generic_4d92ad70']
+  * Dependencies (actual): [('build_osu_generic_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /e13d9731 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x00000000004097ae omb_mpi_init()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/../../../util/osu_util_mpi.c:682
+10 0x0000000000403665 main()  /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_generic_4b898899/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw.c:68
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004046de _start()  ???:0
+=================================
+srun: error: iris-141: task 0: Segmentation fault (core dumped)
+srun: error: iris-163: task 1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUEasyBuildTest %benchmark=latency %placement=same_numa (run: 1/1)
+  * Description: OSU pt2pt, EasyBuild
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_12306598
+  * Node list: iris-141
+  * Job type: batch job (id=6468233)
+  * Dependencies (conceptual): ['build_osu_easybuild_4d92ad70']
+  * Dependencies (actual): [('build_osu_easybuild_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /12306598 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_easybuild_7f59aa48/easybuild/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_latency
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x0000000000408d0e omb_mpi_init()  ???:0
+10 0x00000000004035bc main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004042be _start()  ???:0
+=================================
+srun: error: iris-141: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUEasyBuildTest %benchmark=latency %placement=cross_socket (run: 1/1)
+  * Description: OSU pt2pt, EasyBuild
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_ff49251b
+  * Node list: iris-163
+  * Job type: batch job (id=6468234)
+  * Dependencies (conceptual): ['build_osu_easybuild_4d92ad70']
+  * Dependencies (actual): [('build_osu_easybuild_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /ff49251b -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_easybuild_7f59aa48/easybuild/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_latency
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x0000000000408d0e omb_mpi_init()  ???:0
+10 0x00000000004035bc main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004042be _start()  ???:0
+=================================
+srun: error: iris-163: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUEasyBuildTest %benchmark=latency %placement=inter_node (run: 1/1)
+  * Description: OSU pt2pt, EasyBuild
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_1771dc50
+  * Node list: iris-[141,163]
+  * Job type: batch job (id=6468235)
+  * Dependencies (conceptual): ['build_osu_easybuild_4d92ad70']
+  * Dependencies (actual): [('build_osu_easybuild_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /1771dc50 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_easybuild_7f59aa48/easybuild/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_latency
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x0000000000408d0e omb_mpi_init()  ???:0
+10 0x00000000004035bc main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x00000000004042be _start()  ???:0
+=================================
+srun: error: iris-141: task 0: Segmentation fault (core dumped)
+srun: error: iris-163: task 1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUEasyBuildTest %benchmark=bw %placement=same_numa (run: 1/1)
+  * Description: OSU pt2pt, EasyBuild
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_19e127af
+  * Node list: iris-141
+  * Job type: batch job (id=6468236)
+  * Dependencies (conceptual): ['build_osu_easybuild_4d92ad70']
+  * Dependencies (actual): [('build_osu_easybuild_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /19e127af -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_easybuild_7f59aa48/easybuild/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_bw
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x000000000040904e omb_mpi_init()  ???:0
+10 0x0000000000403653 main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x000000000040461e _start()  ???:0
+=================================
+srun: error: iris-141: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUEasyBuildTest %benchmark=bw %placement=cross_socket (run: 1/1)
+  * Description: OSU pt2pt, EasyBuild
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_6c9f4b3a
+  * Node list: iris-163
+  * Job type: batch job (id=6468237)
+  * Dependencies (conceptual): ['build_osu_easybuild_4d92ad70']
+  * Dependencies (actual): [('build_osu_easybuild_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /6c9f4b3a -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_easybuild_7f59aa48/easybuild/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_bw
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 5 0x000000000009f0f2 ompi_mpi_instance_init_common()  instance.c:0
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x000000000040904e omb_mpi_init()  ???:0
+10 0x0000000000403653 main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x000000000040461e _start()  ???:0
+=================================
+srun: error: iris-163: tasks 0-1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUEasyBuildTest %benchmark=bw %placement=inter_node (run: 1/1)
+  * Description: OSU pt2pt, EasyBuild
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUEasyBuildTest_85eb3969
+  * Node list: iris-[141,163]
+  * Job type: batch job (id=6468238)
+  * Dependencies (conceptual): ['build_osu_easybuild_4d92ad70']
+  * Dependencies (actual): [('build_osu_easybuild_4d92ad70', 'iris:batch', 'foss-2025a')]
+  * Maintainers: []
+  * Failing phase: sanity
+  * Rerun with '-n /85eb3969 -p foss-2025a --system iris -r'
+  * Reason: sanity error: pattern '# OSU MPI' not found in 'rfm_job.out'
+--- rfm_job.out (last 10 lines) ---
+OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/build_osu_easybuild_7f59aa48/easybuild/software/OSU-Micro-Benchmarks/7.5-gompi-2025a/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_bw
+--- rfm_job.out ---
+--- rfm_job.err (last 10 lines) ---
+ 6 0x000000000009fde4 ompi_mpi_instance_init()  ???:0
+ 7 0x0000000000097b1b ompi_mpi_init()  ???:0
+ 8 0x00000000000c5dad MPI_Init()  ???:0
+ 9 0x000000000040904e omb_mpi_init()  ???:0
+10 0x0000000000403653 main()  ???:0
+11 0x00000000000235c5 __libc_start_main()  ???:0
+12 0x000000000040461e _start()  ???:0
+=================================
+srun: error: iris-141: task 0: Segmentation fault (core dumped)
+srun: error: iris-163: task 1: Segmentation fault (core dumped)
+--- rfm_job.err ---
+--------------------------------------------------------------------------------
+
+============================== PERFORMANCE REPORT ==============================
+
+┍━━━━━━━━┯━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━┯━━━━━━━━━┯━━━━━━━━┯━━━━━━━━━━━┑
+│ name   │ sysenv   │ job_nodelist   │ pvar   │ punit   │ pval   │ presult   │
+┝━━━━━━━━┿━━━━━━━━━━┿━━━━━━━━━━━━━━━━┿━━━━━━━━┿━━━━━━━━━┿━━━━━━━━┿━━━━━━━━━━━┥
+┕━━━━━━━━┷━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━┷━━━━━━━━━┷━━━━━━━━┷━━━━━━━━━━━┙
+
+Log file(s) saved in '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
