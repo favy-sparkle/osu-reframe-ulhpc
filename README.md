@@ -49,13 +49,16 @@ Interactively, from inside an allocation:
 | Placement | Aion cores | Iris cores | Path between the ranks |
 |---|---|---|---|
 | `same_l3` | 0, 1 | – | shared L3 cache (same CCX) |
-| `same_numa` | 0, 4 | 0, 1 | same NUMA node, different L3 on Aion |
+| `same_numa` | 0, 4 | 0, 2 | same NUMA node (different L3 on Aion) |
 | `cross_numa` | 0, 16 | – | same socket, different NUMA node |
-| `cross_socket` | 0, 64 | 0, 14 | socket interconnect |
+| `cross_socket` | 0, 64 | 0, 1 | socket interconnect |
 | `inter_node` | 0 / 0 | 0 / 0 | InfiniBand network |
 
 Placements that are not distinct on a cluster are skipped (Iris has one
-NUMA node and one L3 cache per socket).
+NUMA node and one L3 cache per socket). Note that Iris numbers its cores
+**interleaved** (socket 0 = even cores, socket 1 = odd cores), so on Iris
+cores 0 and 1 are on different sockets. Iris tests are pinned to the
+Skylake nodes (`--constraint=skylake`).
 
 Ranks are pinned with `srun --cpu-bind=map_cpu:<a>,<b>`; each task is given
 half of the node (`--cpus-per-task`) so that any core can be selected, and

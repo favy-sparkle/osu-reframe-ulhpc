@@ -26,7 +26,7 @@ site_configuration = {
         },
         {
             'name': 'iris',
-            'descr': 'ULHPC Iris: 2x Intel Xeon (14 cores/socket), IB EDR',
+            'descr': 'ULHPC Iris: 2x Intel Xeon Gold 6132 Skylake (14 cores/socket), IB EDR',
             'hostnames': [r'iris-\d+'],
             'modules_system': 'lmod',
             'partitions': [
@@ -35,9 +35,10 @@ site_configuration = {
                     'descr': 'Iris regular CPU nodes',
                     'scheduler': 'slurm',
                     'launcher': 'srun',
-                    # TODO: pin one CPU generation for stable references,
-                    # e.g. add '--constraint=skylake' once confirmed.
-                    'access': ['--partition=batch', '--qos=normal'],
+                    # Iris batch mixes Broadwell and Skylake nodes; pin one
+                    # CPU generation so references are comparable.
+                    'access': ['--partition=batch', '--qos=normal',
+                               '--constraint=skylake'],
                     'environs': ['foss-2025a'],
                     'max_jobs': 20,
                 },

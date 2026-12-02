@@ -46,14 +46,16 @@ TOPOLOGY = {
             'inter_node':   (0, 0),    # one rank on each of two nodes
         },
     },
-    # Iris: 2 sockets x 14 cores, one NUMA node (and one L3) per socket, so
-    # 'same_l3' and 'cross_numa' are not distinct cases there.
-    # TODO: confirm the core numbering with lscpu on an Iris node.
+    # Iris (lscpu on iris-112, Intel Xeon Gold 6132 "Skylake"): 2 sockets x
+    # 14 cores, one NUMA node and one shared L3 per socket, so 'same_l3' and
+    # 'cross_numa' are not distinct cases. Core numbering is INTERLEAVED:
+    #   NUMA0/socket0 = even cores 0,2,...,26   NUMA1/socket1 = odd cores 1,...,27
+    # so cores 0 and 1 are on DIFFERENT sockets.
     'iris': {
         'cores_per_node': 28,
         'pairs': {
-            'same_numa':    (0, 1),
-            'cross_socket': (0, 14),
+            'same_numa':    (0, 2),    # same socket / NUMA node
+            'cross_socket': (0, 1),    # different sockets
             'inter_node':   (0, 0),
         },
     },
