@@ -1,0 +1,285 @@
+
+Lmod is automatically replacing "env/release/default" with "env/testing/2025a".
+
+[ReFrame Setup]
+  version:           4.8.4
+  command:           '/opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/bin/reframe -C config/ulhpc.py --system aion -c tests/osu_pt2pt.py --performance-report --report-file reports/run-aion-20261206-135230.json -r -n OSUModuleTest'
+  launched by:       fgilbert@iris-129
+  working directory: '/mnt/aiongpfs/users/fgilbert/osu-reframe'
+  settings files:    '<builtin>', 'config/ulhpc.py'
+  selected system:   'aion'
+  check search path: '/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py'
+  stage directory:   '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage'
+  output directory:  '/mnt/aiongpfs/users/fgilbert/osu-reframe/output'
+  log files:         '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
+  results database:  [off] '/home/users/fgilbert/.reframe/reports/results.db'
+
+[==========] Running 10 check(s)
+[==========] Started on Sun Dec  6 13:52:31 2026+0100
+
+[----------] start processing checks
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_l3 /1eb32be8 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_numa /08b037e9 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_numa /c89bd096 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_socket /756848a8 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node /cdd34157 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_l3 /d79c4a0d @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_numa /b233b592 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_numa /c4cd7567 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket /e6563cd6 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node /0f3f27ff @aion:batch+foss-2025a
+[ [31m    FAIL[0m ] ( 1/10) OSUModuleTest %benchmark=latency %placement=same_l3 /1eb32be8 @aion:batch+foss-2025a
+==> test failed during 'run': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_1eb32be8'
+[ [31m    FAIL[0m ] ( 2/10) OSUModuleTest %benchmark=latency %placement=same_numa /08b037e9 @aion:batch+foss-2025a
+==> test failed during 'run': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_08b037e9'
+[ [31m    FAIL[0m ] ( 3/10) OSUModuleTest %benchmark=latency %placement=cross_numa /c89bd096 @aion:batch+foss-2025a
+==> test failed during 'run': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_c89bd096'
+[ [31m    FAIL[0m ] ( 4/10) OSUModuleTest %benchmark=latency %placement=cross_socket /756848a8 @aion:batch+foss-2025a
+==> test failed during 'run': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_756848a8'
+[ [31m    FAIL[0m ] ( 5/10) OSUModuleTest %benchmark=latency %placement=inter_node /cdd34157 @aion:batch+foss-2025a
+==> test failed during 'run': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_cdd34157'
+[ [31m    FAIL[0m ] ( 6/10) OSUModuleTest %benchmark=bw %placement=same_l3 /d79c4a0d @aion:batch+foss-2025a
+==> test failed during 'run': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_d79c4a0d'
+[ [31m    FAIL[0m ] ( 7/10) OSUModuleTest %benchmark=bw %placement=same_numa /b233b592 @aion:batch+foss-2025a
+==> test failed during 'run': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_b233b592'
+[ [31m    FAIL[0m ] ( 8/10) OSUModuleTest %benchmark=bw %placement=cross_numa /c4cd7567 @aion:batch+foss-2025a
+==> test failed during 'run': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_c4cd7567'
+[ [31m    FAIL[0m ] ( 9/10) OSUModuleTest %benchmark=bw %placement=cross_socket /e6563cd6 @aion:batch+foss-2025a
+==> test failed during 'run': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_e6563cd6'
+[ [31m    FAIL[0m ] (10/10) OSUModuleTest %benchmark=bw %placement=inter_node /0f3f27ff @aion:batch+foss-2025a
+==> test failed during 'run': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_0f3f27ff'
+[----------] all spawned checks have finished
+
+[ [31m FAILED [0m ] Ran 10/10 test case(s) from 10 check(s) (10 failure(s), 0 skipped, 0 aborted)
+[==========] Finished on Sun Dec  6 13:52:41 2026+0100
+============================= SUMMARY OF FAILURES ==============================
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=same_l3 (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_1eb32be8
+  * Node list: 
+  * Job type: batch job (id=None)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: run
+  * Rerun with '-n /1eb32be8 -p foss-2025a --system aion -r'
+  * Reason: spawned process error: command 'sbatch rfm_job.sh' failed with exit code 1:
+--- stdout ---
+--- stdout ---
+--- stderr ---
+sbatch: error: CPU count per node can not be satisfied
+sbatch: error: Batch job submission failed: Requested node configuration is not available
+
+--- stderr ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=same_numa (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_08b037e9
+  * Node list: 
+  * Job type: batch job (id=None)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: run
+  * Rerun with '-n /08b037e9 -p foss-2025a --system aion -r'
+  * Reason: spawned process error: command 'sbatch rfm_job.sh' failed with exit code 1:
+--- stdout ---
+--- stdout ---
+--- stderr ---
+sbatch: error: CPU count per node can not be satisfied
+sbatch: error: Batch job submission failed: Requested node configuration is not available
+
+--- stderr ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=cross_numa (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_c89bd096
+  * Node list: 
+  * Job type: batch job (id=None)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: run
+  * Rerun with '-n /c89bd096 -p foss-2025a --system aion -r'
+  * Reason: spawned process error: command 'sbatch rfm_job.sh' failed with exit code 1:
+--- stdout ---
+--- stdout ---
+--- stderr ---
+sbatch: error: CPU count per node can not be satisfied
+sbatch: error: Batch job submission failed: Requested node configuration is not available
+
+--- stderr ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=cross_socket (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_756848a8
+  * Node list: 
+  * Job type: batch job (id=None)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: run
+  * Rerun with '-n /756848a8 -p foss-2025a --system aion -r'
+  * Reason: spawned process error: command 'sbatch rfm_job.sh' failed with exit code 1:
+--- stdout ---
+--- stdout ---
+--- stderr ---
+sbatch: error: CPU count per node can not be satisfied
+sbatch: error: Batch job submission failed: Requested node configuration is not available
+
+--- stderr ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=inter_node (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_cdd34157
+  * Node list: 
+  * Job type: batch job (id=None)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: run
+  * Rerun with '-n /cdd34157 -p foss-2025a --system aion -r'
+  * Reason: spawned process error: command 'sbatch rfm_job.sh' failed with exit code 1:
+--- stdout ---
+--- stdout ---
+--- stderr ---
+sbatch: error: CPU count per node can not be satisfied
+sbatch: error: Batch job submission failed: Requested node configuration is not available
+
+--- stderr ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=bw %placement=same_l3 (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_d79c4a0d
+  * Node list: 
+  * Job type: batch job (id=None)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: run
+  * Rerun with '-n /d79c4a0d -p foss-2025a --system aion -r'
+  * Reason: spawned process error: command 'sbatch rfm_job.sh' failed with exit code 1:
+--- stdout ---
+--- stdout ---
+--- stderr ---
+sbatch: error: CPU count per node can not be satisfied
+sbatch: error: Batch job submission failed: Requested node configuration is not available
+
+--- stderr ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=bw %placement=same_numa (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_b233b592
+  * Node list: 
+  * Job type: batch job (id=None)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: run
+  * Rerun with '-n /b233b592 -p foss-2025a --system aion -r'
+  * Reason: spawned process error: command 'sbatch rfm_job.sh' failed with exit code 1:
+--- stdout ---
+--- stdout ---
+--- stderr ---
+sbatch: error: CPU count per node can not be satisfied
+sbatch: error: Batch job submission failed: Requested node configuration is not available
+
+--- stderr ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=bw %placement=cross_numa (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_c4cd7567
+  * Node list: 
+  * Job type: batch job (id=None)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: run
+  * Rerun with '-n /c4cd7567 -p foss-2025a --system aion -r'
+  * Reason: spawned process error: command 'sbatch rfm_job.sh' failed with exit code 1:
+--- stdout ---
+--- stdout ---
+--- stderr ---
+sbatch: error: CPU count per node can not be satisfied
+sbatch: error: Batch job submission failed: Requested node configuration is not available
+
+--- stderr ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=bw %placement=cross_socket (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_e6563cd6
+  * Node list: 
+  * Job type: batch job (id=None)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: run
+  * Rerun with '-n /e6563cd6 -p foss-2025a --system aion -r'
+  * Reason: spawned process error: command 'sbatch rfm_job.sh' failed with exit code 1:
+--- stdout ---
+--- stdout ---
+--- stderr ---
+sbatch: error: CPU count per node can not be satisfied
+sbatch: error: Batch job submission failed: Requested node configuration is not available
+
+--- stderr ---
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=bw %placement=inter_node (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_0f3f27ff
+  * Node list: 
+  * Job type: batch job (id=None)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: run
+  * Rerun with '-n /0f3f27ff -p foss-2025a --system aion -r'
+  * Reason: spawned process error: command 'sbatch rfm_job.sh' failed with exit code 1:
+--- stdout ---
+--- stdout ---
+--- stderr ---
+sbatch: error: CPU count per node can not be satisfied
+sbatch: error: Batch job submission failed: Requested node configuration is not available
+
+--- stderr ---
+--------------------------------------------------------------------------------
+
+============================== PERFORMANCE REPORT ==============================
+
+┍━━━━━━━━┯━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━┯━━━━━━━━━┯━━━━━━━━┯━━━━━━━━━━━┑
+│ name   │ sysenv   │ job_nodelist   │ pvar   │ punit   │ pval   │ presult   │
+┝━━━━━━━━┿━━━━━━━━━━┿━━━━━━━━━━━━━━━━┿━━━━━━━━┿━━━━━━━━━┿━━━━━━━━┿━━━━━━━━━━━┥
+┕━━━━━━━━┷━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━┷━━━━━━━━━┷━━━━━━━━┷━━━━━━━━━━━┙
+
+Log file(s) saved in '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'

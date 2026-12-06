@@ -1,0 +1,82 @@
+
+Lmod is automatically replacing "env/release/default" with "env/testing/2025a".
+
+[ReFrame Setup]
+  version:           4.8.4
+  command:           '/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/bin/reframe -C config/ulhpc.py --system aion -c tests/osu_pt2pt.py --performance-report --report-file reports/run-aion-20261206-140612.json -r -n OSUModuleTest'
+  launched by:       fgilbert@aion-0165
+  working directory: '/mnt/aiongpfs/users/fgilbert/osu-reframe'
+  settings files:    '<builtin>', 'config/ulhpc.py'
+  selected system:   'aion'
+  check search path: '/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py'
+  stage directory:   '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage'
+  output directory:  '/mnt/aiongpfs/users/fgilbert/osu-reframe/output'
+  log files:         '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
+  results database:  [off] '/home/users/fgilbert/.reframe/reports/results.db'
+
+[==========] Running 10 check(s)
+[==========] Started on Sun Dec  6 14:06:14 2026+0100
+
+[----------] start processing checks
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_l3 /1eb32be8 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_numa /08b037e9 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_numa /c89bd096 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_socket /756848a8 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node /cdd34157 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_l3 /d79c4a0d @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_numa /b233b592 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_numa /c4cd7567 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket /e6563cd6 @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node /0f3f27ff @aion:batch+foss-2025a
+[ [32m      OK[0m ] ( 1/10) OSUModuleTest %benchmark=latency %placement=same_numa /08b037e9 @aion:batch+foss-2025a
+P: latency: 2.24 us (r:2.25, l:-0.05, u:0.05)
+[ [32m      OK[0m ] ( 2/10) OSUModuleTest %benchmark=latency %placement=same_l3 /1eb32be8 @aion:batch+foss-2025a
+P: latency: 0.57 us (r:0.58, l:-0.05, u:0.05)
+[ [32m      OK[0m ] ( 3/10) OSUModuleTest %benchmark=latency %placement=cross_numa /c89bd096 @aion:batch+foss-2025a
+P: latency: 2.31 us (r:2.32, l:-0.05, u:0.05)
+[ [32m      OK[0m ] ( 4/10) OSUModuleTest %benchmark=latency %placement=cross_socket /756848a8 @aion:batch+foss-2025a
+P: latency: 3.76 us (r:3.78, l:-0.05, u:0.05)
+[ [32m      OK[0m ] ( 5/10) OSUModuleTest %benchmark=latency %placement=inter_node /cdd34157 @aion:batch+foss-2025a
+P: latency: 3.88 us (r:3.93, l:-0.1, u:0.1)
+[ [32m      OK[0m ] ( 6/10) OSUModuleTest %benchmark=bw %placement=same_l3 /d79c4a0d @aion:batch+foss-2025a
+P: bw: 14698.81 MB/s (r:14906, l:-0.1, u:0.1)
+[ [32m      OK[0m ] ( 7/10) OSUModuleTest %benchmark=bw %placement=same_numa /b233b592 @aion:batch+foss-2025a
+P: bw: 11639.01 MB/s (r:11933, l:-0.15, u:0.15)
+[ [32m      OK[0m ] ( 8/10) OSUModuleTest %benchmark=bw %placement=cross_numa /c4cd7567 @aion:batch+foss-2025a
+P: bw: 12084.65 MB/s (r:12006, l:-0.27, u:0.27)
+[ [32m      OK[0m ] ( 9/10) OSUModuleTest %benchmark=bw %placement=cross_socket /e6563cd6 @aion:batch+foss-2025a
+P: bw: 9407.44 MB/s (r:9394, l:-0.05, u:0.05)
+[ [32m      OK[0m ] (10/10) OSUModuleTest %benchmark=bw %placement=inter_node /0f3f27ff @aion:batch+foss-2025a
+P: bw: 12328.81 MB/s (r:12328, l:-0.05, u:0.05)
+[----------] all spawned checks have finished
+
+[ [32m PASSED [0m ] Ran 10/10 test case(s) from 10 check(s) (0 failure(s), 0 skipped, 0 aborted)
+[==========] Finished on Sun Dec  6 14:06:27 2026+0100
+
+============================== PERFORMANCE REPORT ==============================
+
+┍━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━━━┑
+│ name                                                     │ sysenv                │ job_nodelist     │ pvar    │ punit   │    pval │ presult   │
+┝━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━━━┥
+│ OSUModuleTest %benchmark=latency %placement=same_l3      │ aion:batch+foss-2025a │ aion-0257        │ latency │ us      │    0.57 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=same_numa    │ aion:batch+foss-2025a │ aion-0121        │ latency │ us      │    2.24 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=cross_numa   │ aion:batch+foss-2025a │ aion-0124        │ latency │ us      │    2.31 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=cross_socket │ aion:batch+foss-2025a │ aion-0134        │ latency │ us      │    3.76 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=inter_node   │ aion:batch+foss-2025a │ aion-[0135,0138] │ latency │ us      │    3.88 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=same_l3           │ aion:batch+foss-2025a │ aion-0147        │ bw      │ MB/s    │ 14698.8 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=same_numa         │ aion:batch+foss-2025a │ aion-0121        │ bw      │ MB/s    │   11639 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=cross_numa        │ aion:batch+foss-2025a │ aion-0257        │ bw      │ MB/s    │ 12084.6 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=cross_socket      │ aion:batch+foss-2025a │ aion-0124        │ bw      │ MB/s    │ 9407.44 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=inter_node        │ aion:batch+foss-2025a │ aion-[0134-0135] │ bw      │ MB/s    │ 12328.8 │ pass      │
+┕━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━━━┙
+
+Log file(s) saved in '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
