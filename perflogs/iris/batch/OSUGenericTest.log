@@ -30,3 +30,9 @@ job_completion_time|system|partition|source|benchmark|placement|job_nodelist|lat
 2026-12-06T01:17:18|iris|batch|generic|bw|inter_node|iris-132,iris-133|12116.67|MB/s|0|None|None
 2026-12-06T01:17:18|iris|batch|generic|bw|inter_node|iris-138,iris-143|12104.49|MB/s|0|None|None
 2026-12-06T01:17:18|iris|batch|generic|bw|inter_node|iris-130,iris-147|12109.84|MB/s|0|None|None
+2026-12-06T15:34:29|iris|batch|generic|latency|inter_node|iris-143,iris-144|4.34|us|4.37|-0.05|0.05
+2026-12-06T15:34:29|iris|batch|generic|latency|same_numa|iris-138|1.91|us|1.93|-0.05|0.05
+2026-12-06T15:34:29|iris|batch|generic|latency|cross_socket|iris-142|3.82|us|3.79|-0.05|0.05
+2026-12-06T15:34:29|iris|batch|generic|bw|same_numa|iris-145|19923.74|MB/s|20004|-0.08|0.08
+2026-12-06T15:34:29|iris|batch|generic|bw|cross_socket|iris-146|19871.29|MB/s|19860|-0.05|0.05
+2026-12-06T15:34:29|iris|batch|generic|bw|inter_node|iris-147,iris-148|12120.76|MB/s|12113|-0.05|0.05
