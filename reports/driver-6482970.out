@@ -1,0 +1,70 @@
+
+Lmod is automatically replacing "env/release/default" with "env/testing/2025a".
+
+[ReFrame Setup]
+  version:           4.8.4
+  command:           '/opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/bin/reframe -C config/ulhpc.py --system iris -c tests/osu_pt2pt.py --performance-report --report-file reports/run-iris-20261206-011217.json -r -n OSUModuleTest'
+  launched by:       fgilbert@iris-112
+  working directory: '/mnt/aiongpfs/users/fgilbert/osu-reframe'
+  settings files:    '<builtin>', 'config/ulhpc.py'
+  selected system:   'iris'
+  check search path: '/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py'
+  stage directory:   '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage'
+  output directory:  '/mnt/aiongpfs/users/fgilbert/osu-reframe/output'
+  log files:         '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
+  results database:  [off] '/home/users/fgilbert/.reframe/reports/results.db'
+
+[==========] Running 10 check(s)
+[==========] Started on Sun Dec  6 01:12:18 2026+0100
+
+[----------] start processing checks
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_l3 /1eb32be8 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 1/10) OSUModuleTest %benchmark=latency %placement=same_l3 /1eb32be8 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_numa /08b037e9 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_numa /c89bd096 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 2/10) OSUModuleTest %benchmark=latency %placement=cross_numa /c89bd096 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_socket /756848a8 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node /cdd34157 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_l3 /d79c4a0d @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 3/10) OSUModuleTest %benchmark=bw %placement=same_l3 /d79c4a0d @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_numa /b233b592 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_numa /c4cd7567 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 4/10) OSUModuleTest %benchmark=bw %placement=cross_numa /c4cd7567 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket /e6563cd6 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node /0f3f27ff @iris:batch+foss-2025a
+[ [32m      OK[0m ] ( 5/10) OSUModuleTest %benchmark=latency %placement=same_numa /08b037e9 @iris:batch+foss-2025a
+P: latency: 1.92 us (r:0, l:None, u:None)
+[ [32m      OK[0m ] ( 6/10) OSUModuleTest %benchmark=latency %placement=cross_socket /756848a8 @iris:batch+foss-2025a
+P: latency: 3.83 us (r:0, l:None, u:None)
+[ [32m      OK[0m ] ( 7/10) OSUModuleTest %benchmark=latency %placement=inter_node /cdd34157 @iris:batch+foss-2025a
+P: latency: 4.42 us (r:0, l:None, u:None)
+[ [32m      OK[0m ] ( 8/10) OSUModuleTest %benchmark=bw %placement=same_numa /b233b592 @iris:batch+foss-2025a
+P: bw: 19326.86 MB/s (r:0, l:None, u:None)
+[ [32m      OK[0m ] ( 9/10) OSUModuleTest %benchmark=bw %placement=cross_socket /e6563cd6 @iris:batch+foss-2025a
+P: bw: 19293.25 MB/s (r:0, l:None, u:None)
+[ [32m      OK[0m ] (10/10) OSUModuleTest %benchmark=bw %placement=inter_node /0f3f27ff @iris:batch+foss-2025a
+P: bw: 12117.29 MB/s (r:0, l:None, u:None)
+[----------] all spawned checks have finished
+
+[ [32m PASSED [0m ] Ran 6/10 test case(s) from 10 check(s) (0 failure(s), 4 skipped, 0 aborted)
+[==========] Finished on Sun Dec  6 01:13:01 2026+0100
+
+============================== PERFORMANCE REPORT ==============================
+
+┍━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━━━┑
+│ name                                                     │ sysenv                │ job_nodelist   │ pvar    │ punit   │    pval │ presult   │
+┝━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━━━┥
+│ OSUModuleTest %benchmark=latency %placement=same_numa    │ iris:batch+foss-2025a │ iris-122       │ latency │ us      │    1.92 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=cross_socket │ iris:batch+foss-2025a │ iris-124       │ latency │ us      │    3.83 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=inter_node   │ iris:batch+foss-2025a │ iris-[132-133] │ latency │ us      │    4.42 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=same_numa         │ iris:batch+foss-2025a │ iris-130       │ bw      │ MB/s    │ 19326.9 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=cross_socket      │ iris:batch+foss-2025a │ iris-138       │ bw      │ MB/s    │ 19293.2 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=inter_node        │ iris:batch+foss-2025a │ iris-[143,147] │ bw      │ MB/s    │ 12117.3 │ pass      │
+┕━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━━━┙
+
+Log file(s) saved in '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'

@@ -1,0 +1,153 @@
+
+Lmod is automatically replacing "env/release/default" with "env/testing/2025a".
+
+[ReFrame Setup]
+  version:           4.8.4
+  command:           '/opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/bin/reframe -C config/ulhpc.py --system iris -c tests/osu_pt2pt.py --performance-report --report-file reports/run-iris-20261202-220804.json -r --repeat 3'
+  launched by:       fgilbert@iris-101
+  working directory: '/mnt/aiongpfs/users/fgilbert/osu-reframe'
+  settings files:    '<builtin>', 'config/ulhpc.py'
+  selected system:   'iris'
+  check search path: '/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py'
+  stage directory:   '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage'
+  output directory:  '/mnt/aiongpfs/users/fgilbert/osu-reframe/output'
+  log files:         '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
+  results database:  [off] '/home/users/fgilbert/.reframe/reports/results.db'
+
+[==========] Running 93 check(s)
+[==========] Started on Wed Dec  2 22:08:07 2026+0100
+
+[----------] start processing checks
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /9972d41f @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 1/93) OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /9972d41f @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /a9f7bf6d @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 2/93) OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /a9f7bf6d @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /ac03381e @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 3/93) OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /ac03381e @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_numa %.repeat_no=0 /64b98d72 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_numa %.repeat_no=1 /1c5495fe @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_numa %.repeat_no=2 /e4b8ad44 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /b6146009 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 4/93) OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /b6146009 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /ed9f01f2 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 5/93) OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /ed9f01f2 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /5c1bd0b6 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 6/93) OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /5c1bd0b6 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_socket %.repeat_no=0 /186a626f @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_socket %.repeat_no=1 /38a0e3c8 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_socket %.repeat_no=2 /79e633c2 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=0 /b890c5dc @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=1 /819f990f @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=2 /c08f65c3 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /e83627ff @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 7/93) OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /e83627ff @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /971cd04a @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 8/93) OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /971cd04a @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /bd872ae2 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 9/93) OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /bd872ae2 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_numa %.repeat_no=0 /0061fd8a @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_numa %.repeat_no=1 /56131d58 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_numa %.repeat_no=2 /59b4a484 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /fcb2a204 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (10/93) OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /fcb2a204 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /a74e1182 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (11/93) OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /a74e1182 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /b097c83d @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (12/93) OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /b097c83d @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket %.repeat_no=0 /56daefaa @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket %.repeat_no=1 /b28deafd @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket %.repeat_no=2 /03d4b591 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node %.repeat_no=0 /9efeeb6b @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node %.repeat_no=1 /4d14bc7d @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node %.repeat_no=2 /5884e8d9 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] fetch_osu ~iris /533cc9a4 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] build_osu_easybuild ~iris:batch+foss-2025a /7f59aa48 @iris:batch+foss-2025a
+[ [32m      OK[0m ] (13/93) fetch_osu ~iris /533cc9a4 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] build_osu_generic ~iris:batch+foss-2025a /4b898899 @iris:batch+foss-2025a
+[ [32m      OK[0m ] (14/93) build_osu_generic ~iris:batch+foss-2025a /4b898899 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /e1400bac @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (15/93) OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /e1400bac @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /57bc7608 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (16/93) OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /57bc7608 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /12cd119e @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (17/93) OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /12cd119e @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_numa %.repeat_no=0 /794cdc44 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_numa %.repeat_no=1 /9f04a052 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_numa %.repeat_no=2 /f5cdb261 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /8d037b55 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (18/93) OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /8d037b55 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /90466751 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (19/93) OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /90466751 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /0cceeae8 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (20/93) OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /0cceeae8 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_socket %.repeat_no=0 /161797be @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_socket %.repeat_no=1 /1761bcb6 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_socket %.repeat_no=2 /3995b026 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=inter_node %.repeat_no=0 /4af2d9fb @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=inter_node %.repeat_no=1 /650fcf3c @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=inter_node %.repeat_no=2 /1538763b @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /7b01c5eb @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (21/93) OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /7b01c5eb @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /f29079a6 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (22/93) OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /f29079a6 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /2c20fa41 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (23/93) OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /2c20fa41 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_numa %.repeat_no=0 /b06110e4 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_numa %.repeat_no=1 /4aad6df1 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_numa %.repeat_no=2 /71712e11 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /fe434809 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (24/93) OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /fe434809 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /810aab7f @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (25/93) OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /810aab7f @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /21d9e7d2 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (26/93) OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /21d9e7d2 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_socket %.repeat_no=0 /01557b68 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_socket %.repeat_no=1 /d703cf45 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_socket %.repeat_no=2 /c3c2f030 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=inter_node %.repeat_no=0 /f0a2985c @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=inter_node %.repeat_no=1 /8e13734d @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=inter_node %.repeat_no=2 /a566fdda @iris:batch+foss-2025a
+[ [32m      OK[0m ] (27/93) build_osu_easybuild ~iris:batch+foss-2025a /7f59aa48 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /9fb35f7d @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (28/93) OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /9fb35f7d @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /8232c50a @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (29/93) OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /8232c50a @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /b2f3b365 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (30/93) OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /b2f3b365 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_numa %.repeat_no=0 /93710f2c @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_numa %.repeat_no=1 /42cc7404 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_numa %.repeat_no=2 /e73a9b28 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /f60a1101 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (31/93) OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /f60a1101 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /69eaac27 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (32/93) OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /69eaac27 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /376c04fa @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (33/93) OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /376c04fa @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_socket %.repeat_no=0 /56d19fd8 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_socket %.repeat_no=1 /6ce5c31a @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_socket %.repeat_no=2 /459ba095 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=inter_node %.repeat_no=0 /cd4ef909 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=inter_node %.repeat_no=1 /ac834cdf @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=inter_node %.repeat_no=2 /6de3f70a @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /eeada843 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (34/93) OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /eeada843 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /1fd2f9e6 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (35/93) OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /1fd2f9e6 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /6603c488 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (36/93) OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /6603c488 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_numa %.repeat_no=0 /c46d5188 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_numa %.repeat_no=1 /5ea20112 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_numa %.repeat_no=2 /dedee262 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /9f8d1e7e @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (37/93) OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /9f8d1e7e @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /2f5a8df8 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (38/93) OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /2f5a8df8 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /055675ce @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (39/93) OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /055675ce @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_socket %.repeat_no=0 /48411bfe @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_socket %.repeat_no=1 /193dbfa9 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_socket %.repeat_no=2 /2f8ee9fa @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=inter_node %.repeat_no=0 /19ddb910 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=inter_node %.repeat_no=1 /03ea2312 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=inter_node %.repeat_no=2 /b659d70f @iris:batch+foss-2025a
+[2026-12-03T01:08:17.059] error: *** JOB 6468477 ON iris-101 CANCELLED AT 2026-12-03T01:08:17 DUE TO TIME LIMIT ***

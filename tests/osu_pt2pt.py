@@ -63,27 +63,38 @@ TOPOLOGY = {
 
 # Reference values per system, benchmark and placement:
 #     placement: (reference value, allowed relative deviation)
-# Aion values: first measurements, 2 Dec 2026, default tolerance 15 %.
-# TODO: replace with the output of scripts/analyze_results.py
-#       (results/suggested_references.txt) after the repeated runs.
+# Values from scripts/analyze_results.py (results/suggested_references.txt):
+# mean of all runs (3 sources, repeated runs, several nodes);
+# tolerance = max(5 %, 3 x coefficient of variation).
 REFERENCES = {
     'aion': {
         'latency': {
-            'same_l3':      (0.57, 0.15),
-            'same_numa':    (2.25, 0.15),
-            'cross_numa':   (2.31, 0.15),
-            'cross_socket': (3.77, 0.15),
-            'inter_node':   (3.9, 0.15),
+            'same_l3': (0.58, 0.05),
+            'same_numa': (2.25, 0.05),
+            'cross_numa': (2.32, 0.05),
+            'cross_socket': (3.78, 0.05),
+            'inter_node': (3.93, 0.1),
         },
         'bw': {
-            'same_l3':      (14664, 0.15),
-            'same_numa':    (11715, 0.15),
-            'cross_numa':   (12033, 0.15),
-            'cross_socket': (9534, 0.15),
-            'inter_node':   (12000, 0.15),
+            'same_l3': (14906, 0.1),
+            'same_numa': (11933, 0.15),
+            'cross_numa': (12006, 0.27),
+            'cross_socket': (9394, 0.05),
+            'inter_node': (12328, 0.05),
         },
     },
-    'iris': {'latency': {}, 'bw': {}},
+    'iris': {
+        'latency': {
+            'same_numa': (1.93, 0.05),
+            'cross_socket': (3.79, 0.05),
+            'inter_node': (4.37, 0.05),
+        },
+        'bw': {
+            'same_numa': (20004, 0.08),
+            'cross_socket': (19860, 0.05),
+            'inter_node': (12113, 0.05),
+        },
+    },
 }
 
 

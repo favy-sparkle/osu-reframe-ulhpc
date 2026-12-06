@@ -12,6 +12,12 @@
 # aion  latency  cross_numa    n= 12 mean=      2.32 cv= 0.28%  -> +/-5%
 # aion  latency  cross_socket  n= 12 mean=      3.78 cv= 0.25%  -> +/-5%
 # aion  latency  inter_node    n= 12 mean=      3.93 cv= 3.25%  -> +/-10%
+# iris  bw       same_numa     n= 10 mean=  20003.82 cv= 2.64%  -> +/-8%
+# iris  bw       cross_socket  n= 10 mean=  19859.98 cv= 1.45%  -> +/-5%
+# iris  bw       inter_node    n= 10 mean=  12112.68 cv= 0.04%  -> +/-5%
+# iris  latency  same_numa     n= 10 mean=      1.93 cv= 0.72%  -> +/-5%
+# iris  latency  cross_socket  n= 10 mean=      3.79 cv= 0.85%  -> +/-5%
+# iris  latency  inter_node    n= 10 mean=      4.37 cv= 0.70%  -> +/-5%
 
 REFERENCES = {
     'aion': {
@@ -28,6 +34,18 @@ REFERENCES = {
             'cross_numa': (12006, 0.27),
             'cross_socket': (9394, 0.05),
             'inter_node': (12328, 0.05),
+        },
+    },
+    'iris': {
+        'latency': {
+            'same_numa': (1.93, 0.05),
+            'cross_socket': (3.79, 0.05),
+            'inter_node': (4.37, 0.05),
+        },
+        'bw': {
+            'same_numa': (20004, 0.08),
+            'cross_socket': (19860, 0.05),
+            'inter_node': (12113, 0.05),
         },
     },
 }
