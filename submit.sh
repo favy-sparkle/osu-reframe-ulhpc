@@ -15,8 +15,9 @@
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1
-#SBATCH --time=03:00:00
+#SBATCH --time=12:00:00
 #SBATCH --output=reports/driver-%j.out
 
 cd "${SLURM_SUBMIT_DIR}"
+export SLURM_EXPORT_ENV=ALL
 exec ./run.sh "$@"
