@@ -84,6 +84,10 @@ Skylake nodes (`--constraint=skylake`).
 Ranks are pinned with `srun --cpu-bind=map_cpu:<a>,<b>`; each task is given
 half of the node (`--cpus-per-task`) so that any core can be selected, and
 nodes are requested `--exclusive` so other jobs do not disturb the result.
+For `inter_node`, `--switches=1` asks Slurm for two nodes under the same
+InfiniBand leaf switch, so the network path is the same in every run (on Aion,
+pairs across leaf switches measure about 4.5 µs instead of 3.9 µs; the switch
+map is saved in `topology/aion_switches.txt`).
 
 ### Binary sources
 
@@ -128,11 +132,15 @@ binary source, benchmark and placement**, as
 * value = mean of that source's repeated runs;
 * tolerance = max(5 %, 3 x CV), where the coefficient of variation is
   pooled over the three sources of the same case;
+* inter-node latency has a minimum tolerance of 20 %: it crosses the shared
+  InfiniBand network, where other jobs' traffic and the node pair change it
+  by up to ~16 %; real network faults (e.g. TCP fallback) are 3-5x slower;
 * the check is one-sided: a test fails only on a degradation (latency
   above value x (1 + tol), bandwidth below value x (1 - tol)).
 
 `analyze_results.py` also replays every past measurement against the new
-references; with the final references all 292 measurements pass.
+references: 313 of 314 pass; the one failure is a genuine 6.17 µs anomaly
+on aion-0206 + aion-0330 (normal: 3.9 µs).
 
 To regenerate them after new runs (e.g. after an MPI or firmware update):
 
@@ -156,6 +164,7 @@ drivers, BIOS settings (e.g. AMD NPS mode), or the toolchain (2025b).
 | Iris: segmentation fault in `MPI_Init` (PMIx `gds/shmem2`) | `PMIX_MCA_gds=hash` set for the Iris partition in `config/ulhpc.py` |
 | `--export=NONE` in the driver job left `srun` with an empty environment | `export SLURM_EXPORT_ENV=ALL` in `submit.sh` |
 | EasyBuild skipped the build because OSU 7.5 is already installed centrally | `--rebuild`, plus the `OSU binary:` sanity check |
+| Inter-node latency 4.5-6.2 µs when the two nodes are under different InfiniBand leaf switches or the network is busy | `--switches=1` for `inter_node`, plus a 20 % minimum tolerance (Slurm may still assign two switches) |
 
 ## Repository layout
 
@@ -166,7 +175,7 @@ submit.sh                     One-command batch launcher (sbatch submit.sh aion|
 run.sh                        Runs ReFrame (used by submit.sh, or inside salloc)
 scripts/analyze_results.py    Summary table, plots and suggested references
 scripts/update_references.py  Copies the suggested references into the test
-topology/                     hwloc (lstopo) and lscpu output for Aion and Iris
+topology/                     hwloc (lstopo), lscpu and Aion switch map
 results/                      Output of the analysis script
 perflogs/                     Performance logs written by ReFrame (raw data)
 reports/                      Driver logs and JSON run reports (one per run)
