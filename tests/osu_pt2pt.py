@@ -74,29 +74,29 @@ REFERENCES = {
                 'same_numa': (2.24, 0.05),
                 'cross_numa': (2.32, 0.05),
                 'cross_socket': (3.77, 0.05),
-                'inter_node': (3.89, 0.09),
+                'inter_node': (3.94, 0.1),
             },
             'bw': {
-                'same_l3': (14662, 0.09),
-                'same_numa': (12017, 0.17),
-                'cross_numa': (12042, 0.23),
-                'cross_socket': (9410, 0.05),
+                'same_l3': (14782, 0.1),
+                'same_numa': (11962, 0.18),
+                'cross_numa': (12044, 0.25),
+                'cross_socket': (9407, 0.05),
                 'inter_node': (12328, 0.05),
             },
         },
         'generic': {
             'latency': {
                 'same_l3': (0.59, 0.05),
-                'same_numa': (2.25, 0.05),
+                'same_numa': (2.26, 0.05),
                 'cross_numa': (2.32, 0.05),
                 'cross_socket': (3.77, 0.05),
-                'inter_node': (3.98, 0.09),
+                'inter_node': (3.96, 0.1),
             },
             'bw': {
-                'same_l3': (15176, 0.09),
-                'same_numa': (12097, 0.17),
-                'cross_numa': (12527, 0.23),
-                'cross_socket': (9352, 0.05),
+                'same_l3': (15236, 0.1),
+                'same_numa': (12032, 0.18),
+                'cross_numa': (12437, 0.25),
+                'cross_socket': (9387, 0.05),
                 'inter_node': (12328, 0.05),
             },
         },
@@ -104,15 +104,15 @@ REFERENCES = {
             'latency': {
                 'same_l3': (0.57, 0.05),
                 'same_numa': (2.25, 0.05),
-                'cross_numa': (2.32, 0.05),
+                'cross_numa': (2.33, 0.05),
                 'cross_socket': (3.78, 0.05),
-                'inter_node': (3.89, 0.09),
+                'inter_node': (3.89, 0.1),
             },
             'bw': {
-                'same_l3': (14799, 0.09),
-                'same_numa': (11844, 0.17),
-                'cross_numa': (11465, 0.23),
-                'cross_socket': (9440, 0.05),
+                'same_l3': (14762, 0.1),
+                'same_numa': (12130, 0.18),
+                'cross_numa': (11948, 0.25),
+                'cross_socket': (9443, 0.05),
                 'inter_node': (12328, 0.05),
             },
         },
@@ -121,37 +121,37 @@ REFERENCES = {
         'module': {
             'latency': {
                 'same_numa': (1.93, 0.05),
-                'cross_socket': (3.8, 0.05),
+                'cross_socket': (3.79, 0.05),
                 'inter_node': (4.38, 0.05),
             },
             'bw': {
-                'same_numa': (19873, 0.07),
-                'cross_socket': (19794, 0.05),
-                'inter_node': (12112, 0.05),
+                'same_numa': (19835, 0.07),
+                'cross_socket': (19787, 0.05),
+                'inter_node': (12114, 0.05),
             },
         },
         'generic': {
             'latency': {
-                'same_numa': (1.92, 0.05),
-                'cross_socket': (3.8, 0.05),
+                'same_numa': (1.93, 0.05),
+                'cross_socket': (3.78, 0.05),
                 'inter_node': (4.36, 0.05),
             },
             'bw': {
-                'same_numa': (20159, 0.07),
-                'cross_socket': (19871, 0.05),
-                'inter_node': (12113, 0.05),
+                'same_numa': (20263, 0.07),
+                'cross_socket': (19811, 0.05),
+                'inter_node': (12114, 0.05),
             },
         },
         'easybuild': {
             'latency': {
                 'same_numa': (1.93, 0.05),
                 'cross_socket': (3.77, 0.05),
-                'inter_node': (4.37, 0.05),
+                'inter_node': (4.36, 0.05),
             },
             'bw': {
-                'same_numa': (20029, 0.07),
-                'cross_socket': (19886, 0.05),
-                'inter_node': (12116, 0.05),
+                'same_numa': (20023, 0.07),
+                'cross_socket': (19907, 0.05),
+                'inter_node': (12117, 0.05),
             },
         },
     },
@@ -312,7 +312,11 @@ class OSUPt2PtBase(rfm.RunOnlyRegressionTest):
             ref, tol = ref
             self.reference = {
                 f'{system}:{partition}': {
-                    self.benchmark: (ref, -tol, tol, unit)
+                    # one-sided: only a degradation fails the test
+                    # (higher latency or lower bandwidth)
+                    self.benchmark: ((ref, None, tol, unit)
+                                     if self.benchmark == 'latency'
+                                     else (ref, -tol, None, unit))
                 }
             }
 

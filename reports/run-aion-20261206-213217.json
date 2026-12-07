@@ -1,0 +1,3616 @@
+{
+  "session_info": {
+    "data_version": "4.1",
+    "hostname": "aion-0164",
+    "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+    "time_start": "20261206T213219+0100",
+    "time_start_unix": 1796589139.1057239,
+    "time_end": "20261206T213800+0100",
+    "time_end_unix": 1796589480.2100396,
+    "time_elapsed": 341.10431575775146,
+    "cmdline": "/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/bin/reframe -C config/ulhpc.py --system aion -c tests/osu_pt2pt.py --performance-report --report-file reports/run-aion-20261206-213217.json -r",
+    "config_files": [
+      "<builtin>",
+      "config/ulhpc.py"
+    ],
+    "log_files": [
+      "/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log"
+    ],
+    "prefix_output": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output",
+    "prefix_stage": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage",
+    "user": "fgilbert",
+    "version": "4.8.4",
+    "workdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe",
+    "num_cases": 33,
+    "num_failures": 2,
+    "num_aborted": 0,
+    "num_skipped": 0
+  },
+  "runs": [
+    {
+      "num_cases": 33,
+      "num_failures": 2,
+      "num_aborted": 0,
+      "num_skipped": 0,
+      "run_index": 0,
+      "testcases": [
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:32:25+01:00",
+          "job_completion_time_unix": 1796589145.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.02264237403869629,
+          "time_performance": 0.013089179992675781,
+          "time_run": 10.622389078140259,
+          "time_sanity": 0.01697373390197754,
+          "time_setup": 0.05408072471618652,
+          "time_total": 11.384637355804443,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:0",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_1eb32be8",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0252"
+          ],
+          "job_submit_time": 1796589141.0619152,
+          "jobid": "16545416",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=latency %placement=same_l3",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "1eb32be8",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=latency %placement=same_l3",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              0.59,
+              0.58,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "same_l3",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_1eb32be8",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_1eb32be8",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_00",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:32:26+01:00",
+          "job_completion_time_unix": 1796589146.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.02259063720703125,
+          "time_performance": 0.013336658477783203,
+          "time_run": 9.472309589385986,
+          "time_sanity": 0.01764988899230957,
+          "time_setup": 0.03452920913696289,
+          "time_total": 11.340386152267456,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:1",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_08b037e9",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0256"
+          ],
+          "job_submit_time": 1796589141.779876,
+          "jobid": "16545417",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=latency %placement=same_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "08b037e9",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=latency %placement=same_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              2.25,
+              2.24,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "same_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_08b037e9",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_08b037e9",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_01",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:32:27+01:00",
+          "job_completion_time_unix": 1796589147.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022583723068237305,
+          "time_performance": 0.012613773345947266,
+          "time_run": 9.271503210067749,
+          "time_sanity": 0.0162813663482666,
+          "time_setup": 0.03456616401672363,
+          "time_total": 11.79341197013855,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:2",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_c89bd096",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0257"
+          ],
+          "job_submit_time": 1796589142.5478938,
+          "jobid": "16545420",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=latency %placement=cross_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "c89bd096",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=latency %placement=cross_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              2.34,
+              2.32,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "cross_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_c89bd096",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_c89bd096",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_02",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:32:27+01:00",
+          "job_completion_time_unix": 1796589147.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022504091262817383,
+          "time_performance": 0.012812137603759766,
+          "time_run": 8.543835639953613,
+          "time_sanity": 0.018183469772338867,
+          "time_setup": 0.03446149826049805,
+          "time_total": 11.77011227607727,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:3",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_756848a8",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0261"
+          ],
+          "job_submit_time": 1796589143.3275852,
+          "jobid": "16545421",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=latency %placement=cross_socket",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "756848a8",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=latency %placement=cross_socket",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              3.76,
+              3.77,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "cross_socket",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_756848a8",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_756848a8",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_03",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": "performance",
+          "fail_reason": "performance error: failed to meet references: latency=4.25 us, expected 3.89 (l=3.5399000000000003, u=4.240100000000001)",
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:32:29+01:00",
+          "job_completion_time_unix": 1796589149.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "fail",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.02274036407470703,
+          "time_performance": 0.013253450393676758,
+          "time_run": 7.418091058731079,
+          "time_sanity": 0.015524625778198242,
+          "time_setup": 0.04046034812927246,
+          "time_total": 11.410792589187622,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:4",
+          "fail_info": {
+            "exc_type": "PerformanceError",
+            "exc_value": "failed to meet references: latency=4.25 us, expected 3.89 (l=3.5399000000000003, u=4.240100000000001)",
+            "traceback": [
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/executors/__init__.py\", line 387, in _safe_call\n    return fn(*args, **kwargs)\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/hooks.py\", line 109, in _fn\n    func(obj, *args, **kwargs)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/pipeline.py\", line 2222, in performance\n    self.check_performance()\n    ~~~~~~~~~~~~~~~~~~~~~~^^\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/pipeline.py\", line 2419, in check_performance\n    raise PerformanceError(msg + '\\n\\t'.join(errors))\n"
+            ]
+          },
+          "fail_severe": false,
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0252",
+            "aion-0262"
+          ],
+          "job_submit_time": 1796589144.1114752,
+          "jobid": "16545422",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=latency %placement=inter_node",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "cdd34157",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=latency %placement=inter_node",
+          "num_cpus_per_task": 128,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 1,
+          "num_tasks_per_socket": null,
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_cdd34157",
+          "perfvalues": {
+            "aion:batch:latency": [
+              4.25,
+              3.89,
+              -0.09,
+              0.09,
+              "us",
+              "fail"
+            ]
+          },
+          "placement": "inter_node",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_cdd34157",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_cdd34157",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_04",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:32:29+01:00",
+          "job_completion_time_unix": 1796589149.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.02250218391418457,
+          "time_performance": 0.01329350471496582,
+          "time_run": 7.020081520080566,
+          "time_sanity": 0.017024993896484375,
+          "time_setup": 0.03437018394470215,
+          "time_total": 11.67317819595337,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:5",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_d79c4a0d",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0264"
+          ],
+          "job_submit_time": 1796589144.8289454,
+          "jobid": "16545423",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=bw %placement=same_l3",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "d79c4a0d",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=bw %placement=same_l3",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              15503.91,
+              14662,
+              -0.09,
+              0.09,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "same_l3",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_bw)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_d79c4a0d",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_d79c4a0d",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_05",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:32:29+01:00",
+          "job_completion_time_unix": 1796589149.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022509336471557617,
+          "time_performance": 0.012978792190551758,
+          "time_run": 6.342641353607178,
+          "time_sanity": 0.0172574520111084,
+          "time_setup": 0.034607887268066406,
+          "time_total": 11.64942741394043,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:6",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_b233b592",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0265"
+          ],
+          "job_submit_time": 1796589145.5488627,
+          "jobid": "16545425",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=bw %placement=same_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "b233b592",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=bw %placement=same_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              11633.66,
+              12017,
+              -0.17,
+              0.17,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "same_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_bw)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_b233b592",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_b233b592",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_06",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:32:29+01:00",
+          "job_completion_time_unix": 1796589149.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.02251601219177246,
+          "time_performance": 0.012888908386230469,
+          "time_run": 5.662257432937622,
+          "time_sanity": 0.01732015609741211,
+          "time_setup": 0.03432011604309082,
+          "time_total": 11.624971866607666,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:7",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_c4cd7567",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0256"
+          ],
+          "job_submit_time": 1796589146.2680552,
+          "jobid": "16545426",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=bw %placement=cross_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "c4cd7567",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=bw %placement=cross_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              12056.52,
+              12042,
+              -0.23,
+              0.23,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "cross_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_bw)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_c4cd7567",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_c4cd7567",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_07",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:32:30+01:00",
+          "job_completion_time_unix": 1796589150.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022820711135864258,
+          "time_performance": 0.014259099960327148,
+          "time_run": 5.421439170837402,
+          "time_sanity": 0.01812148094177246,
+          "time_setup": 0.034238576889038086,
+          "time_total": 12.03914189338684,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:8",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_e6563cd6",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0279"
+          ],
+          "job_submit_time": 1796589146.9889019,
+          "jobid": "16545427",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=bw %placement=cross_socket",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "e6563cd6",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=bw %placement=cross_socket",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              9389.71,
+              9410,
+              -0.05,
+              0.05,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "cross_socket",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_bw)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_e6563cd6",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_e6563cd6",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_08",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:32:32+01:00",
+          "job_completion_time_unix": 1796589152.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.02265310287475586,
+          "time_performance": 0.016180753707885742,
+          "time_run": 5.502334117889404,
+          "time_sanity": 0.01927781105041504,
+          "time_setup": 0.034621477127075195,
+          "time_total": 13.027888298034668,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:9",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_0f3f27ff",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0252",
+            "aion-0257"
+          ],
+          "job_submit_time": 1796589147.9658122,
+          "jobid": "16545428",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=bw %placement=inter_node",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "0f3f27ff",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=bw %placement=inter_node",
+          "num_cpus_per_task": 128,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 1,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              12328.48,
+              12328,
+              -0.05,
+              0.05,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "inter_node",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_bw)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_0f3f27ff",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_0f3f27ff",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_09",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": true,
+          "job_completion_time": "2026-12-06T21:32:31+01:00",
+          "job_completion_time_unix": 1796589151.3931003,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.021996736526489258,
+          "time_performance": 0.005492448806762695,
+          "time_run": 65.99560213088989,
+          "time_sanity": 0.0055332183837890625,
+          "time_setup": 0.02720808982849121,
+          "time_total": 74.18317461013794,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:10",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/fetch_osu_ca7878a5",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0164"
+          ],
+          "job_submit_time": 1796589148.4127896,
+          "jobid": "970060",
+          "system": "aion",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "Fetch OSU Micro-Benchmarks source",
+          "display_name": "fetch_osu ~aion",
+          "env_vars": {},
+          "exclusive_access": false,
+          "executable": "wget",
+          "executable_opts": [
+            "-q",
+            "https://mvapich.cse.ohio-state.edu/download/mvapich/osu-micro-benchmarks-7.5.tar.gz"
+          ],
+          "extra_resources": {},
+          "hashcode": "ca7878a5",
+          "keep_files": [],
+          "local": true,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "fetch_osu ~aion",
+          "num_cpus_per_task": null,
+          "num_gpus_per_node": null,
+          "num_tasks": 1,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": null,
+          "num_tasks_per_socket": null,
+          "perfvalues": {},
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [],
+          "readonly_files": [],
+          "short_name": "fetch_osu_ca7878a5",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/fetch_osu_ca7878a5",
+          "strict_check": true,
+          "tags": [],
+          "time_limit": null,
+          "unique_name": "fetch_osu_acb59545",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": "rfm_build.err",
+          "build_stdout": "rfm_build.out",
+          "dependencies_actual": [
+            [
+              "fetch_osu_acb59545",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "fetch_osu_acb59545"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": true,
+          "job_completion_time": null,
+          "job_completion_time_unix": null,
+          "job_stderr": null,
+          "job_stdout": null,
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 61.2754111289978,
+          "time_performance": 0.0053119659423828125,
+          "time_run": 10.096257448196411,
+          "time_sanity": 0.005487680435180664,
+          "time_setup": 0.037245750427246094,
+          "time_total": 71.59432911872864,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:11",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "job_exitcode": null,
+          "job_nodelist": [],
+          "job_submit_time": null,
+          "jobid": null,
+          "system": "aion",
+          "build_locally": false,
+          "build_prefix": "osu-micro-benchmarks-7.5",
+          "build_time_limit": 1800.0,
+          "descr": "Build OSU from source with foss/2025a",
+          "display_name": "build_osu_generic ~aion:batch+foss-2025a",
+          "env_vars": {},
+          "exclusive_access": false,
+          "executable": "./build_osu_generic_579a3add",
+          "executable_opts": [],
+          "extra_resources": {},
+          "hashcode": "983c913b",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "build_osu_generic ~aion:batch+foss-2025a",
+          "num_cpus_per_task": null,
+          "num_gpus_per_node": null,
+          "num_tasks": 1,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": null,
+          "num_tasks_per_socket": null,
+          "perfvalues": {},
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [
+            "cp /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/fetch_osu_ca7878a5/osu-micro-benchmarks-7.5.tar.gz /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+            "tar xzf osu-micro-benchmarks-7.5.tar.gz",
+            "cd osu-micro-benchmarks-7.5"
+          ],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [],
+          "readonly_files": [],
+          "short_name": "build_osu_generic_983c913b",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "strict_check": true,
+          "tags": [],
+          "time_limit": null,
+          "unique_name": "build_osu_generic_579a3add",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_generic_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_generic_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:33:37+01:00",
+          "job_completion_time_unix": 1796589217.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022899627685546875,
+          "time_performance": 0.013252973556518555,
+          "time_run": 5.298917293548584,
+          "time_sanity": 0.018274784088134766,
+          "time_setup": 0.039968013763427734,
+          "time_total": 6.1091742515563965,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:12",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUGenericTest_9439becd",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0252"
+          ],
+          "job_submit_time": 1796589214.5780442,
+          "jobid": "16545451",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, generic compilation",
+          "display_name": "OSUGenericTest %benchmark=latency %placement=same_l3",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "extra_resources": {},
+          "hashcode": "9439becd",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUGenericTest %benchmark=latency %placement=same_l3",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              0.59,
+              0.59,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "same_l3",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUGenericTest_9439becd",
+          "source": "generic",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUGenericTest_9439becd",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUGenericTest_00",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_generic_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_generic_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:33:40+01:00",
+          "job_completion_time_unix": 1796589220.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.023109912872314453,
+          "time_performance": 0.012755632400512695,
+          "time_run": 6.694360971450806,
+          "time_sanity": 0.01741814613342285,
+          "time_setup": 0.03723907470703125,
+          "time_total": 7.937503099441528,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:13",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUGenericTest_01853fc6",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0252"
+          ],
+          "job_submit_time": 1796589215.0302768,
+          "jobid": "16545452",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, generic compilation",
+          "display_name": "OSUGenericTest %benchmark=latency %placement=same_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "extra_resources": {},
+          "hashcode": "01853fc6",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUGenericTest %benchmark=latency %placement=same_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              2.27,
+              2.25,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "same_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUGenericTest_01853fc6",
+          "source": "generic",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUGenericTest_01853fc6",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUGenericTest_01",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_generic_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_generic_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:33:40+01:00",
+          "job_completion_time_unix": 1796589220.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022955894470214844,
+          "time_performance": 0.012731552124023438,
+          "time_run": 6.677335023880005,
+          "time_sanity": 0.01704573631286621,
+          "time_setup": 0.03673124313354492,
+          "time_total": 8.304882526397705,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:14",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUGenericTest_671b3f26",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0256"
+          ],
+          "job_submit_time": 1796589215.4848914,
+          "jobid": "16545453",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, generic compilation",
+          "display_name": "OSUGenericTest %benchmark=latency %placement=cross_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "extra_resources": {},
+          "hashcode": "671b3f26",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUGenericTest %benchmark=latency %placement=cross_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              2.34,
+              2.32,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "cross_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUGenericTest_671b3f26",
+          "source": "generic",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUGenericTest_671b3f26",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUGenericTest_02",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_generic_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_generic_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:33:40+01:00",
+          "job_completion_time_unix": 1796589220.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.023216962814331055,
+          "time_performance": 0.012599468231201172,
+          "time_run": 5.825404644012451,
+          "time_sanity": 0.016309022903442383,
+          "time_setup": 0.03703880310058594,
+          "time_total": 7.840517282485962,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:15",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUGenericTest_f9337642",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0257"
+          ],
+          "job_submit_time": 1796589215.9341774,
+          "jobid": "16545455",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, generic compilation",
+          "display_name": "OSUGenericTest %benchmark=latency %placement=cross_socket",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "extra_resources": {},
+          "hashcode": "f9337642",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUGenericTest %benchmark=latency %placement=cross_socket",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              3.78,
+              3.77,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "cross_socket",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUGenericTest_f9337642",
+          "source": "generic",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUGenericTest_f9337642",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUGenericTest_03",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_generic_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_generic_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:33:40+01:00",
+          "job_completion_time_unix": 1796589220.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022948741912841797,
+          "time_performance": 0.013588666915893555,
+          "time_run": 5.814694166183472,
+          "time_sanity": 0.01601552963256836,
+          "time_setup": 0.03616142272949219,
+          "time_total": 8.211491107940674,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:16",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUGenericTest_b6faf074",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0261",
+            "aion-0262"
+          ],
+          "job_submit_time": 1796589216.3837485,
+          "jobid": "16545456",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, generic compilation",
+          "display_name": "OSUGenericTest %benchmark=latency %placement=inter_node",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "extra_resources": {},
+          "hashcode": "b6faf074",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUGenericTest %benchmark=latency %placement=inter_node",
+          "num_cpus_per_task": 128,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 1,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              3.88,
+              3.98,
+              -0.09,
+              0.09,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "inter_node",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_latency\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUGenericTest_b6faf074",
+          "source": "generic",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUGenericTest_b6faf074",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUGenericTest_04",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_generic_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_generic_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:33:40+01:00",
+          "job_completion_time_unix": 1796589220.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.023036956787109375,
+          "time_performance": 0.013603687286376953,
+          "time_run": 5.4066479206085205,
+          "time_sanity": 0.017763137817382812,
+          "time_setup": 0.03695416450500488,
+          "time_total": 8.186906337738037,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:17",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUGenericTest_14d93286",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0264"
+          ],
+          "job_submit_time": 1796589216.834191,
+          "jobid": "16545457",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, generic compilation",
+          "display_name": "OSUGenericTest %benchmark=bw %placement=same_l3",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "extra_resources": {},
+          "hashcode": "14d93286",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUGenericTest %benchmark=bw %placement=same_l3",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              15537.9,
+              15176,
+              -0.09,
+              0.09,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "same_l3",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUGenericTest_14d93286",
+          "source": "generic",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUGenericTest_14d93286",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUGenericTest_05",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_generic_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_generic_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:33:41+01:00",
+          "job_completion_time_unix": 1796589221.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.023184776306152344,
+          "time_performance": 0.01273488998413086,
+          "time_run": 5.226830959320068,
+          "time_sanity": 0.016977787017822266,
+          "time_setup": 0.03665041923522949,
+          "time_total": 8.390504360198975,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:18",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUGenericTest_780a83bb",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0265"
+          ],
+          "job_submit_time": 1796589217.283645,
+          "jobid": "16545458",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, generic compilation",
+          "display_name": "OSUGenericTest %benchmark=bw %placement=same_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "extra_resources": {},
+          "hashcode": "780a83bb",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUGenericTest %benchmark=bw %placement=same_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              11706.17,
+              12097,
+              -0.17,
+              0.17,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "same_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUGenericTest_780a83bb",
+          "source": "generic",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUGenericTest_780a83bb",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUGenericTest_06",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_generic_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_generic_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:33:41+01:00",
+          "job_completion_time_unix": 1796589221.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.023746728897094727,
+          "time_performance": 0.012778759002685547,
+          "time_run": 4.829347372055054,
+          "time_sanity": 0.01697063446044922,
+          "time_setup": 0.03812098503112793,
+          "time_total": 8.553211688995361,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:19",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUGenericTest_b831a315",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0279"
+          ],
+          "job_submit_time": 1796589217.9100068,
+          "jobid": "16545459",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, generic compilation",
+          "display_name": "OSUGenericTest %benchmark=bw %placement=cross_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "extra_resources": {},
+          "hashcode": "b831a315",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUGenericTest %benchmark=bw %placement=cross_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              11987.91,
+              12527,
+              -0.23,
+              0.23,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "cross_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUGenericTest_b831a315",
+          "source": "generic",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUGenericTest_b831a315",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUGenericTest_07",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_generic_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_generic_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:33:42+01:00",
+          "job_completion_time_unix": 1796589222.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.02278923988342285,
+          "time_performance": 0.014713048934936523,
+          "time_run": 5.329204559326172,
+          "time_sanity": 0.023371219635009766,
+          "time_setup": 0.03659796714782715,
+          "time_total": 9.431277513504028,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:20",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUGenericTest_a0e78742",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0287"
+          ],
+          "job_submit_time": 1796589218.3608747,
+          "jobid": "16545460",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, generic compilation",
+          "display_name": "OSUGenericTest %benchmark=bw %placement=cross_socket",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "extra_resources": {},
+          "hashcode": "a0e78742",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUGenericTest %benchmark=bw %placement=cross_socket",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              9562.2,
+              9352,
+              -0.05,
+              0.05,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "cross_socket",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUGenericTest_a0e78742",
+          "source": "generic",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUGenericTest_a0e78742",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUGenericTest_08",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_generic_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_generic_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:33:42+01:00",
+          "job_completion_time_unix": 1796589222.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.0228879451751709,
+          "time_performance": 0.01655411720275879,
+          "time_run": 4.541280746459961,
+          "time_sanity": 0.019438743591308594,
+          "time_setup": 0.036080121994018555,
+          "time_total": 9.0277578830719,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:21",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUGenericTest_e13d9731",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0189",
+            "aion-0192"
+          ],
+          "job_submit_time": 1796589218.813927,
+          "jobid": "16545462",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, generic compilation",
+          "display_name": "OSUGenericTest %benchmark=bw %placement=inter_node",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b",
+          "extra_resources": {},
+          "hashcode": "e13d9731",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUGenericTest %benchmark=bw %placement=inter_node",
+          "num_cpus_per_task": 128,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 1,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              12328.8,
+              12328,
+              -0.05,
+              0.05,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "inter_node",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_generic_983c913b/osu-micro-benchmarks-7.5/c/mpi/pt2pt/standard/osu_bw\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUGenericTest_e13d9731",
+          "source": "generic",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUGenericTest_e13d9731",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUGenericTest_09",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": "rfm_build.err",
+          "build_stdout": "rfm_build.out",
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": true,
+          "job_completion_time": null,
+          "job_completion_time_unix": null,
+          "job_stderr": null,
+          "job_stdout": null,
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 321.67920303344727,
+          "time_performance": 0.005231618881225586,
+          "time_run": 0.1394646167755127,
+          "time_sanity": 0.005442619323730469,
+          "time_setup": 0.03320479393005371,
+          "time_total": 330.4007873535156,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:22",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/build_osu_easybuild_7d29af88",
+          "job_exitcode": null,
+          "job_nodelist": [],
+          "job_submit_time": null,
+          "jobid": null,
+          "system": "aion",
+          "build_locally": false,
+          "build_time_limit": 1800.0,
+          "descr": "Build OSU with EasyBuild (gompi/2025a)",
+          "display_name": "build_osu_easybuild ~aion:batch+foss-2025a",
+          "env_vars": {},
+          "exclusive_access": false,
+          "executable": "./build_osu_easybuild_579a3add",
+          "executable_opts": [],
+          "extra_resources": {},
+          "hashcode": "7d29af88",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "tools/EasyBuild/5.4.1"
+          ],
+          "name": "build_osu_easybuild ~aion:batch+foss-2025a",
+          "num_cpus_per_task": null,
+          "num_gpus_per_node": null,
+          "num_tasks": 1,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": null,
+          "num_tasks_per_socket": null,
+          "perfvalues": {},
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [],
+          "readonly_files": [],
+          "short_name": "build_osu_easybuild_7d29af88",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88",
+          "strict_check": true,
+          "tags": [],
+          "time_limit": null,
+          "unique_name": "build_osu_easybuild_579a3add",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_easybuild_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_easybuild_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:37:55+01:00",
+          "job_completion_time_unix": 1796589475.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022318363189697266,
+          "time_performance": 0.012798547744750977,
+          "time_run": 5.301271677017212,
+          "time_sanity": 0.019563674926757812,
+          "time_setup": 0.037706851959228516,
+          "time_total": 5.955167055130005,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:23",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUEasyBuildTest_1a2ac079",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0330"
+          ],
+          "job_submit_time": 1796589471.3518958,
+          "jobid": "16545589",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, EasyBuild",
+          "display_name": "OSUEasyBuildTest %benchmark=latency %placement=same_l3",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild",
+          "extra_resources": {},
+          "hashcode": "1a2ac079",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUEasyBuildTest %benchmark=latency %placement=same_l3",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              0.57,
+              0.57,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "same_l3",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "module use /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild/modules/all",
+            "module load perf/OSU-Micro-Benchmarks/7.5-gompi-2025a",
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUEasyBuildTest_1a2ac079",
+          "source": "easybuild",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUEasyBuildTest_1a2ac079",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUEasyBuildTest_00",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_easybuild_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_easybuild_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:37:56+01:00",
+          "job_completion_time_unix": 1796589476.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022645950317382812,
+          "time_performance": 0.012720108032226562,
+          "time_run": 5.352733135223389,
+          "time_sanity": 0.022159099578857422,
+          "time_setup": 0.03558063507080078,
+          "time_total": 6.395871639251709,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:24",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUEasyBuildTest_12306598",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0333"
+          ],
+          "job_submit_time": 1796589471.8032403,
+          "jobid": "16545590",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, EasyBuild",
+          "display_name": "OSUEasyBuildTest %benchmark=latency %placement=same_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild",
+          "extra_resources": {},
+          "hashcode": "12306598",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUEasyBuildTest %benchmark=latency %placement=same_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              2.25,
+              2.25,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "same_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "module use /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild/modules/all",
+            "module load perf/OSU-Micro-Benchmarks/7.5-gompi-2025a",
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUEasyBuildTest_12306598",
+          "source": "easybuild",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUEasyBuildTest_12306598",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUEasyBuildTest_01",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_easybuild_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_easybuild_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:37:57+01:00",
+          "job_completion_time_unix": 1796589477.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022457599639892578,
+          "time_performance": 0.012928962707519531,
+          "time_run": 6.178622245788574,
+          "time_sanity": 0.02070903778076172,
+          "time_setup": 0.03521084785461426,
+          "time_total": 7.607748746871948,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:25",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUEasyBuildTest_f75dcc4d",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0252"
+          ],
+          "job_submit_time": 1796589472.2543406,
+          "jobid": "16545591",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, EasyBuild",
+          "display_name": "OSUEasyBuildTest %benchmark=latency %placement=cross_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild",
+          "extra_resources": {},
+          "hashcode": "f75dcc4d",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUEasyBuildTest %benchmark=latency %placement=cross_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              2.35,
+              2.32,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "cross_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "module use /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild/modules/all",
+            "module load perf/OSU-Micro-Benchmarks/7.5-gompi-2025a",
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUEasyBuildTest_f75dcc4d",
+          "source": "easybuild",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUEasyBuildTest_f75dcc4d",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUEasyBuildTest_02",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_easybuild_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_easybuild_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:37:57+01:00",
+          "job_completion_time_unix": 1796589477.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.02238011360168457,
+          "time_performance": 0.012916088104248047,
+          "time_run": 5.768430948257446,
+          "time_sanity": 0.019394874572753906,
+          "time_setup": 0.03544497489929199,
+          "time_total": 7.5837249755859375,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:26",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUEasyBuildTest_ff49251b",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0256"
+          ],
+          "job_submit_time": 1796589472.7040029,
+          "jobid": "16545592",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, EasyBuild",
+          "display_name": "OSUEasyBuildTest %benchmark=latency %placement=cross_socket",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild",
+          "extra_resources": {},
+          "hashcode": "ff49251b",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUEasyBuildTest %benchmark=latency %placement=cross_socket",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              3.78,
+              3.78,
+              -0.05,
+              0.05,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "cross_socket",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "module use /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild/modules/all",
+            "module load perf/OSU-Micro-Benchmarks/7.5-gompi-2025a",
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUEasyBuildTest_ff49251b",
+          "source": "easybuild",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUEasyBuildTest_ff49251b",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUEasyBuildTest_03",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_easybuild_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_easybuild_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:37:57+01:00",
+          "job_completion_time_unix": 1796589477.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.0225982666015625,
+          "time_performance": 0.012993097305297852,
+          "time_run": 5.360292911529541,
+          "time_sanity": 0.01809215545654297,
+          "time_setup": 0.035071611404418945,
+          "time_total": 7.560142278671265,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:27",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUEasyBuildTest_1771dc50",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0257",
+            "aion-0261"
+          ],
+          "job_submit_time": 1796589473.1570237,
+          "jobid": "16545593",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, EasyBuild",
+          "display_name": "OSUEasyBuildTest %benchmark=latency %placement=inter_node",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild",
+          "extra_resources": {},
+          "hashcode": "1771dc50",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUEasyBuildTest %benchmark=latency %placement=inter_node",
+          "num_cpus_per_task": 128,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 1,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:latency": [
+              3.9,
+              3.89,
+              -0.09,
+              0.09,
+              "us",
+              "pass"
+            ]
+          },
+          "placement": "inter_node",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "module use /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild/modules/all",
+            "module load perf/OSU-Micro-Benchmarks/7.5-gompi-2025a",
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUEasyBuildTest_1771dc50",
+          "source": "easybuild",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUEasyBuildTest_1771dc50",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUEasyBuildTest_04",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_easybuild_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_easybuild_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:37:57+01:00",
+          "job_completion_time_unix": 1796589477.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022516727447509766,
+          "time_performance": 0.012644290924072266,
+          "time_run": 5.339470624923706,
+          "time_sanity": 0.01966238021850586,
+          "time_setup": 0.03637290000915527,
+          "time_total": 7.927747964859009,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:28",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUEasyBuildTest_0ae72476",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0262"
+          ],
+          "job_submit_time": 1796589473.6072319,
+          "jobid": "16545594",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, EasyBuild",
+          "display_name": "OSUEasyBuildTest %benchmark=bw %placement=same_l3",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild",
+          "extra_resources": {},
+          "hashcode": "0ae72476",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUEasyBuildTest %benchmark=bw %placement=same_l3",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              14577.17,
+              14799,
+              -0.09,
+              0.09,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "same_l3",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "module use /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild/modules/all",
+            "module load perf/OSU-Micro-Benchmarks/7.5-gompi-2025a",
+            "echo \"OSU binary: $(which osu_bw)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUEasyBuildTest_0ae72476",
+          "source": "easybuild",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUEasyBuildTest_0ae72476",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUEasyBuildTest_05",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_easybuild_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_easybuild_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:37:59+01:00",
+          "job_completion_time_unix": 1796589479.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.02243328094482422,
+          "time_performance": 0.012712717056274414,
+          "time_run": 6.19915246963501,
+          "time_sanity": 0.01972174644470215,
+          "time_setup": 0.0349273681640625,
+          "time_total": 9.171892404556274,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:29",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUEasyBuildTest_19e127af",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0330"
+          ],
+          "job_submit_time": 1796589474.059746,
+          "jobid": "16545595",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, EasyBuild",
+          "display_name": "OSUEasyBuildTest %benchmark=bw %placement=same_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild",
+          "extra_resources": {},
+          "hashcode": "19e127af",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUEasyBuildTest %benchmark=bw %placement=same_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              13560.29,
+              11844,
+              -0.17,
+              0.17,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "same_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "module use /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild/modules/all",
+            "module load perf/OSU-Micro-Benchmarks/7.5-gompi-2025a",
+            "echo \"OSU binary: $(which osu_bw)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUEasyBuildTest_19e127af",
+          "source": "easybuild",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUEasyBuildTest_19e127af",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUEasyBuildTest_06",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_easybuild_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_easybuild_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": "performance",
+          "fail_reason": "performance error: failed to meet references: bw=14364.27 MB/s, expected 11465 (l=8828.050000000001, u=14101.949999999999)",
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:37:59+01:00",
+          "job_completion_time_unix": 1796589479.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "fail",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.023235797882080078,
+          "time_performance": 0.012652158737182617,
+          "time_run": 5.555267810821533,
+          "time_sanity": 0.019530773162841797,
+          "time_setup": 0.03548741340637207,
+          "time_total": 8.98395562171936,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:30",
+          "fail_info": {
+            "exc_type": "PerformanceError",
+            "exc_value": "failed to meet references: bw=14364.27 MB/s, expected 11465 (l=8828.050000000001, u=14101.949999999999)",
+            "traceback": [
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/executors/__init__.py\", line 387, in _safe_call\n    return fn(*args, **kwargs)\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/hooks.py\", line 109, in _fn\n    func(obj, *args, **kwargs)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/pipeline.py\", line 2222, in performance\n    self.check_performance()\n    ~~~~~~~~~~~~~~~~~~~~~~^^\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/pipeline.py\", line 2419, in check_performance\n    raise PerformanceError(msg + '\\n\\t'.join(errors))\n"
+            ]
+          },
+          "fail_severe": false,
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0264"
+          ],
+          "job_submit_time": 1796589474.5793364,
+          "jobid": "16545597",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, EasyBuild",
+          "display_name": "OSUEasyBuildTest %benchmark=bw %placement=cross_numa",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild",
+          "extra_resources": {},
+          "hashcode": "e6b25773",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUEasyBuildTest %benchmark=bw %placement=cross_numa",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUEasyBuildTest_e6b25773",
+          "perfvalues": {
+            "aion:batch:bw": [
+              14364.27,
+              11465,
+              -0.23,
+              0.23,
+              "MB/s",
+              "fail"
+            ]
+          },
+          "placement": "cross_numa",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "module use /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild/modules/all",
+            "module load perf/OSU-Micro-Benchmarks/7.5-gompi-2025a",
+            "echo \"OSU binary: $(which osu_bw)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUEasyBuildTest_e6b25773",
+          "source": "easybuild",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUEasyBuildTest_e6b25773",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUEasyBuildTest_07",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_easybuild_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_easybuild_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:37:59+01:00",
+          "job_completion_time_unix": 1796589479.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.0227813720703125,
+          "time_performance": 0.012782573699951172,
+          "time_run": 5.267427921295166,
+          "time_sanity": 0.020075082778930664,
+          "time_setup": 0.03507709503173828,
+          "time_total": 9.082420825958252,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:31",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUEasyBuildTest_6c9f4b3a",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0265"
+          ],
+          "job_submit_time": 1796589475.0299375,
+          "jobid": "16545599",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, EasyBuild",
+          "display_name": "OSUEasyBuildTest %benchmark=bw %placement=cross_socket",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild",
+          "extra_resources": {},
+          "hashcode": "6c9f4b3a",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUEasyBuildTest %benchmark=bw %placement=cross_socket",
+          "num_cpus_per_task": 64,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 2,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              9455.06,
+              9440,
+              -0.05,
+              0.05,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "cross_socket",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "module use /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild/modules/all",
+            "module load perf/OSU-Micro-Benchmarks/7.5-gompi-2025a",
+            "echo \"OSU binary: $(which osu_bw)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUEasyBuildTest_6c9f4b3a",
+          "source": "easybuild",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUEasyBuildTest_6c9f4b3a",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUEasyBuildTest_08",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [
+            [
+              "build_osu_easybuild_579a3add",
+              "aion:batch",
+              "foss-2025a"
+            ]
+          ],
+          "dependencies_conceptual": [
+            "build_osu_easybuild_579a3add"
+          ],
+          "environ": "foss-2025a",
+          "fail_phase": null,
+          "fail_reason": null,
+          "filename": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-06T21:37:59+01:00",
+          "job_completion_time_unix": 1796589479.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "pass",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30",
+          "time_compile": 0.022579669952392578,
+          "time_performance": 0.012748003005981445,
+          "time_run": 5.1704301834106445,
+          "time_sanity": 0.01778388023376465,
+          "time_setup": 0.036397695541381836,
+          "time_total": 9.370702743530273,
+          "uuid": "c9069ef9-e6ce-44f2-89a8-d415a3700e30:0:32",
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUEasyBuildTest_85eb3969",
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0275",
+            "aion-0279"
+          ],
+          "job_submit_time": 1796589475.4809756,
+          "jobid": "16545600",
+          "system": "aion",
+          "benchmark": "bw",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, EasyBuild",
+          "display_name": "OSUEasyBuildTest %benchmark=bw %placement=inter_node",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_bw",
+          "executable_opts": [
+            "-m",
+            "1048576:1048576"
+          ],
+          "expected_bin_prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild",
+          "extra_resources": {},
+          "hashcode": "85eb3969",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [],
+          "name": "OSUEasyBuildTest %benchmark=bw %placement=inter_node",
+          "num_cpus_per_task": 128,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 1,
+          "num_tasks_per_socket": null,
+          "perfvalues": {
+            "aion:batch:bw": [
+              12328.26,
+              12328,
+              -0.05,
+              0.05,
+              "MB/s",
+              "pass"
+            ]
+          },
+          "placement": "inter_node",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "module use /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/build_osu_easybuild_7d29af88/easybuild/modules/all",
+            "module load perf/OSU-Micro-Benchmarks/7.5-gompi-2025a",
+            "echo \"OSU binary: $(which osu_bw)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUEasyBuildTest_85eb3969",
+          "source": "easybuild",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUEasyBuildTest_85eb3969",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUEasyBuildTest_09",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        }
+      ]
+    }
+  ],
+  "restored_cases": []
+}

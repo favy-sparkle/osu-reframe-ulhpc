@@ -49,3 +49,13 @@ job_completion_time|system|partition|source|benchmark|placement|job_nodelist|lat
 2026-12-06T15:33:07|aion|batch|easybuild|bw|cross_numa|aion-0038|11953.55|MB/s|12006|-0.27|0.27
 2026-12-06T15:33:07|aion|batch|easybuild|bw|cross_socket|aion-0114|9449.62|MB/s|9394|-0.05|0.05
 2026-12-06T15:33:08|aion|batch|easybuild|bw|same_numa|aion-0033|11697.18|MB/s|11933|-0.15|0.15
+2026-12-06T21:37:55|aion|batch|easybuild|latency|same_l3|aion-0330|0.57|us|0.57|-0.05|0.05
+2026-12-06T21:37:56|aion|batch|easybuild|latency|same_numa|aion-0333|2.25|us|2.25|-0.05|0.05
+2026-12-06T21:37:57|aion|batch|easybuild|latency|cross_numa|aion-0252|2.35|us|2.32|-0.05|0.05
+2026-12-06T21:37:57|aion|batch|easybuild|latency|cross_socket|aion-0256|3.78|us|3.78|-0.05|0.05
+2026-12-06T21:37:57|aion|batch|easybuild|latency|inter_node|aion-0257,aion-0261|3.9|us|3.89|-0.09|0.09
+2026-12-06T21:37:57|aion|batch|easybuild|bw|same_l3|aion-0262|14577.17|MB/s|14799|-0.09|0.09
+2026-12-06T21:37:59|aion|batch|easybuild|bw|same_numa|aion-0330|13560.29|MB/s|11844|-0.17|0.17
+2026-12-06T21:37:59|aion|batch|easybuild|bw|cross_numa|aion-0264|14364.27|MB/s|11465|-0.23|0.23
+2026-12-06T21:37:59|aion|batch|easybuild|bw|cross_socket|aion-0265|9455.06|MB/s|9440|-0.05|0.05
+2026-12-06T21:37:59|aion|batch|easybuild|bw|inter_node|aion-0275,aion-0279|12328.26|MB/s|12328|-0.05|0.05

@@ -170,6 +170,21 @@ def suggest_references(rows):
         lines.append(f'# {sysname:5} {src:9} {bench:8} {place:13} '
                      f'n={s["n"]:3} mean={s["mean"]:10.2f} '
                      f'pooled cv={p["cv"]:5.2f}%  -> +/-{tol:.0%}')
+    # replay check: would each past measurement pass the new references?
+    # (one-sided, as in the test: only higher latency / lower bw fails)
+    bad = []
+    for r in rows:
+        mean, tol = refs[r['system']][r['source']][r['benchmark']][r['placement']]
+        if r['benchmark'] == 'latency':
+            worse = r['value'] > mean * (1 + tol)
+        else:
+            worse = r['value'] < mean * (1 - tol)
+        if worse:
+            bad.append(r)
+    lines += ['', f'# replay check: {len(rows) - len(bad)} of {len(rows)} '
+              'past measurements pass these references (one-sided)']
+    lines += [f"#   would fail: {r['system']} {r['source']} {r['benchmark']} "
+              f"{r['placement']} {r['value']} on {r['nodes']}" for r in bad]
     lines += ['', 'REFERENCES = {']
     for sysname in sorted(refs):
         lines.append(f"    '{sysname}': {{")
