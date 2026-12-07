@@ -1,0 +1,47 @@
+
+Lmod is automatically replacing "env/release/default" with "env/testing/2025a".
+
+[ReFrame Setup]
+  version:           4.8.4
+  command:           "/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/bin/reframe -C config/ulhpc.py --system aion -c tests/osu_pt2pt.py --performance-report --report-file reports/run-aion-20261207-115403.json -r -n 'OSUModuleTest.*latency.*inter_node' --repeat 3"
+  launched by:       fgilbert@aion-0002
+  working directory: '/mnt/aiongpfs/users/fgilbert/osu-reframe'
+  settings files:    '<builtin>', 'config/ulhpc.py'
+  selected system:   'aion'
+  check search path: '/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py'
+  stage directory:   '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage'
+  output directory:  '/mnt/aiongpfs/users/fgilbert/osu-reframe/output'
+  log files:         '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
+  results database:  [off] '/home/users/fgilbert/.reframe/reports/results.db'
+
+[==========] Running 3 check(s)
+[==========] Started on Mon Dec  7 11:54:05 2026+0100
+
+[----------] start processing checks
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=0 /b890c5dc @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=1 /819f990f @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=2 /c08f65c3 @aion:batch+foss-2025a
+[ [32m      OK[0m ] (1/3) OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=0 /b890c5dc @aion:batch+foss-2025a
+P: latency: 3.88 us (r:3.94, l:None, u:0.1)
+[ [32m      OK[0m ] (2/3) OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=1 /819f990f @aion:batch+foss-2025a
+P: latency: 4.05 us (r:3.94, l:None, u:0.1)
+[ [32m      OK[0m ] (3/3) OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=2 /c08f65c3 @aion:batch+foss-2025a
+P: latency: 3.87 us (r:3.94, l:None, u:0.1)
+[----------] all spawned checks have finished
+
+[ [32m PASSED [0m ] Ran 3/3 test case(s) from 3 check(s) (0 failure(s), 0 skipped, 0 aborted)
+[==========] Finished on Mon Dec  7 11:54:13 2026+0100
+
+============================== PERFORMANCE REPORT ==============================
+
+┍━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━┯━━━━━━━━━━━┑
+│ name                                                   │ sysenv                │ job_nodelist     │ pvar    │ punit   │   pval │ presult   │
+┝━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━┿━━━━━━━━━━━┥
+│ OSUModuleTest %benchmark=latency %placement=inter_node │ aion:batch+foss-2025a │ aion-[0250,0252] │ latency │ us      │   3.88 │ pass      │
+├────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=inter_node │ aion:batch+foss-2025a │ aion-[0255,0268] │ latency │ us      │   4.05 │ pass      │
+├────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=inter_node │ aion:batch+foss-2025a │ aion-[0192,0195] │ latency │ us      │   3.87 │ pass      │
+┕━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━┷━━━━━━━━━━━┙
+
+Log file(s) saved in '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'

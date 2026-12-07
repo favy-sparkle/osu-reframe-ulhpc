@@ -32,3 +32,7 @@ Lmod is automatically replacing "env/release/default" with "env/testing/2025a".
 [ [33m    SKIP[0m ] ( 4/10) OSUModuleTest %benchmark=bw %placement=cross_numa /c4cd7567 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
 [ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket /e6563cd6 @iris:batch+foss-2025a
 [ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node /0f3f27ff @iris:batch+foss-2025a
+[ [32m      OK[0m ] ( 5/10) OSUModuleTest %benchmark=latency %placement=same_numa /08b037e9 @iris:batch+foss-2025a
+P: latency: 1.96 us (r:1.93, l:None, u:0.05)
+[ [32m      OK[0m ] ( 6/10) OSUModuleTest %benchmark=latency %placement=cross_socket /756848a8 @iris:batch+foss-2025a
+P: latency: 3.84 us (r:3.79, l:None, u:0.05)

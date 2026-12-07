@@ -82,3 +82,6 @@ job_completion_time|system|partition|source|benchmark|placement|job_nodelist|lat
 2026-12-07T10:59:18|aion|batch|module|latency|inter_node|aion-0030,aion-0145|4.51|us|3.94|None|0.1
 2026-12-07T10:59:21|aion|batch|module|latency|inter_node|aion-0030,aion-0145|4.53|us|3.94|None|0.1
 2026-12-07T10:59:24|aion|batch|module|latency|inter_node|aion-0030,aion-0145|4.56|us|3.94|None|0.1
+2026-12-07T11:54:10|aion|batch|module|latency|inter_node|aion-0250,aion-0252|3.88|us|3.94|None|0.1
+2026-12-07T11:54:12|aion|batch|module|latency|inter_node|aion-0255,aion-0268|4.05|us|3.94|None|0.1
+2026-12-07T11:54:12|aion|batch|module|latency|inter_node|aion-0192,aion-0195|3.87|us|3.94|None|0.1
