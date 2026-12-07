@@ -99,20 +99,20 @@ its own tests. Builds run once per session on a compute node.
 Every job prints `OSU binary: <path>` and the sanity check verifies the
 path, so each result is guaranteed to come from the intended source.
 
-## Results (mean of repeated runs, all sources; Aion 16, Iris 14 runs per case)
+## Results (mean of repeated runs, all sources; Aion 19, Iris 17 runs per case)
 
 | Case | Aion | Iris |
 |---|---|---|
 | latency, same L3 | 0.58 µs | – |
 | latency, same NUMA | 2.25 µs | 1.93 µs |
 | latency, other NUMA | 2.32 µs | – |
-| latency, other socket | 3.77 µs | 3.79 µs |
-| latency, other node | 3.92 µs | 4.37 µs |
-| bandwidth, same L3 | 14 865 MB/s | – |
-| bandwidth, same NUMA | 11 988 MB/s | 19 999 MB/s |
-| bandwidth, other NUMA | 12 013 MB/s | – |
-| bandwidth, other socket | 9 401 MB/s | 19 842 MB/s |
-| bandwidth, other node | 12 328 MB/s | 12 113 MB/s |
+| latency, other socket | 3.77 µs | 3.78 µs |
+| latency, other node | 3.93 µs | 4.37 µs |
+| bandwidth, same L3 | 14 919 MB/s | – |
+| bandwidth, same NUMA | 12 037 MB/s | 20 016 MB/s |
+| bandwidth, other NUMA | 12 138 MB/s | – |
+| bandwidth, other socket | 9 412 MB/s | 19 830 MB/s |
+| bandwidth, other node | 12 328 MB/s | 12 115 MB/s |
 
 These match the typical Aion values given in the project description
 (~2.3 µs intra-node, ~3.9 µs inter-node, ~12 000 MB/s). The three binary
@@ -127,7 +127,12 @@ binary source, benchmark and placement**, as
 
 * value = mean of that source's repeated runs;
 * tolerance = max(5 %, 3 x CV), where the coefficient of variation is
-  pooled over the three sources of the same case.
+  pooled over the three sources of the same case;
+* the check is one-sided: a test fails only on a degradation (latency
+  above value x (1 + tol), bandwidth below value x (1 - tol)).
+
+`analyze_results.py` also replays every past measurement against the new
+references; with the final references all 292 measurements pass.
 
 To regenerate them after new runs (e.g. after an MPI or firmware update):
 
