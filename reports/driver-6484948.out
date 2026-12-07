@@ -36,3 +36,53 @@ Lmod is automatically replacing "env/release/default" with "env/testing/2025a".
 P: latency: 1.96 us (r:1.93, l:None, u:0.05)
 [ [32m      OK[0m ] ( 6/10) OSUModuleTest %benchmark=latency %placement=cross_socket /756848a8 @iris:batch+foss-2025a
 P: latency: 3.84 us (r:3.79, l:None, u:0.05)
+[ [31m    FAIL[0m ] ( 7/10) OSUModuleTest %benchmark=latency %placement=inter_node /cdd34157 @iris:batch+foss-2025a
+P: latency: 4.63 us (r:4.38, l:None, u:0.05)
+==> test failed during 'performance': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_cdd34157'
+[ [32m      OK[0m ] ( 8/10) OSUModuleTest %benchmark=bw %placement=same_numa /b233b592 @iris:batch+foss-2025a
+P: bw: 20064.64 MB/s (r:19835, l:-0.07, u:None)
+[ [32m      OK[0m ] ( 9/10) OSUModuleTest %benchmark=bw %placement=cross_socket /e6563cd6 @iris:batch+foss-2025a
+P: bw: 19914.63 MB/s (r:19787, l:-0.05, u:None)
+[ [32m      OK[0m ] (10/10) OSUModuleTest %benchmark=bw %placement=inter_node /0f3f27ff @iris:batch+foss-2025a
+P: bw: 12114.65 MB/s (r:12114, l:-0.05, u:None)
+[----------] all spawned checks have finished
+
+[ [31m FAILED [0m ] Ran 6/10 test case(s) from 10 check(s) (1 failure(s), 4 skipped, 0 aborted)
+[==========] Finished on Mon Dec  7 12:04:24 2026+0100
+============================= SUMMARY OF FAILURES ==============================
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=inter_node (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: iris:batch
+  * Environment: foss-2025a
+  * Test file: /mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/iris/batch/foss-2025a/OSUModuleTest_cdd34157
+  * Node list: iris-[129,141]
+  * Job type: batch job (id=6485229)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: performance
+  * Rerun with '-n /cdd34157 -p foss-2025a --system iris -r'
+  * Reason: performance error: failed to meet references: latency=4.63 us, expected 4.38 (l=-inf, u=4.599)
+--------------------------------------------------------------------------------
+
+============================== PERFORMANCE REPORT ==============================
+
+┍━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━━━┑
+│ name                                                     │ sysenv                │ job_nodelist   │ pvar    │ punit   │    pval │ presult   │
+┝━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━━━┥
+│ OSUModuleTest %benchmark=latency %placement=same_numa    │ iris:batch+foss-2025a │ iris-141       │ latency │ us      │    1.96 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=cross_socket │ iris:batch+foss-2025a │ iris-141       │ latency │ us      │    3.84 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=inter_node   │ iris:batch+foss-2025a │ iris-[129,141] │ latency │ us      │    4.63 │ fail      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=same_numa         │ iris:batch+foss-2025a │ iris-129       │ bw      │ MB/s    │ 20064.6 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=cross_socket      │ iris:batch+foss-2025a │ iris-141       │ bw      │ MB/s    │ 19914.6 │ pass      │
+├──────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=inter_node        │ iris:batch+foss-2025a │ iris-[129,141] │ bw      │ MB/s    │ 12114.6 │ pass      │
+┕━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━━━┙
+
+Log file(s) saved in '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'

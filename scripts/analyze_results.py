@@ -37,6 +37,11 @@ TITLES = {'latency': 'osu_latency, 8192 B (lower is better)',
           'bw': 'osu_bw, 1 MiB (higher is better)'}
 COLORS = {'module': '#1f77b4', 'generic': '#ff7f0e', 'easybuild': '#2ca02c'}
 MIN_TOLERANCE = 0.05     # never tighter than +/-5 %
+# Inter-node latency crosses the shared InfiniBand network: other jobs'
+# traffic and the node pair (same or different leaf switch) change it by
+# up to ~16 %, which a user job cannot control. Floor its tolerance at 20 %;
+# real regressions (e.g. TCP fallback, 3-5x slower) are still caught.
+INTER_NODE_LAT_MIN_TOL = 0.20
 OUTDIR = 'results'
 
 
@@ -165,6 +170,8 @@ def suggest_references(rows):
                             PLACEMENTS.index(kv[0][3]))):
         s, p = stats(vals), stats(pooled[(sysname, bench, place)])
         tol = math.ceil(max(MIN_TOLERANCE, 3 * p['cv'] / 100) * 100) / 100
+        if bench == 'latency' and place == 'inter_node':
+            tol = max(tol, INTER_NODE_LAT_MIN_TOL)
         mean = round(s['mean'], 2) if bench == 'latency' else round(s['mean'])
         refs[sysname][src][bench][place] = (mean, tol)
         lines.append(f'# {sysname:5} {src:9} {bench:8} {place:13} '

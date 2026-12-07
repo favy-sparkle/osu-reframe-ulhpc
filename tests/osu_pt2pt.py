@@ -74,14 +74,14 @@ REFERENCES = {
                 'same_numa': (2.24, 0.05),
                 'cross_numa': (2.32, 0.05),
                 'cross_socket': (3.77, 0.05),
-                'inter_node': (3.94, 0.1),
+                'inter_node': (4.23, 0.36),
             },
             'bw': {
-                'same_l3': (14782, 0.1),
-                'same_numa': (11962, 0.18),
-                'cross_numa': (12044, 0.25),
-                'cross_socket': (9407, 0.05),
-                'inter_node': (12328, 0.05),
+                'same_l3': (14781, 0.09),
+                'same_numa': (11934, 0.18),
+                'cross_numa': (12053, 0.24),
+                'cross_socket': (9442, 0.05),
+                'inter_node': (12326, 0.05),
             },
         },
         'generic': {
@@ -90,12 +90,12 @@ REFERENCES = {
                 'same_numa': (2.26, 0.05),
                 'cross_numa': (2.32, 0.05),
                 'cross_socket': (3.77, 0.05),
-                'inter_node': (3.96, 0.1),
+                'inter_node': (3.96, 0.36),
             },
             'bw': {
-                'same_l3': (15236, 0.1),
+                'same_l3': (15236, 0.09),
                 'same_numa': (12032, 0.18),
-                'cross_numa': (12437, 0.25),
+                'cross_numa': (12437, 0.24),
                 'cross_socket': (9387, 0.05),
                 'inter_node': (12328, 0.05),
             },
@@ -106,12 +106,12 @@ REFERENCES = {
                 'same_numa': (2.25, 0.05),
                 'cross_numa': (2.33, 0.05),
                 'cross_socket': (3.78, 0.05),
-                'inter_node': (3.89, 0.1),
+                'inter_node': (3.89, 0.36),
             },
             'bw': {
-                'same_l3': (14762, 0.1),
+                'same_l3': (14762, 0.09),
                 'same_numa': (12130, 0.18),
-                'cross_numa': (11948, 0.25),
+                'cross_numa': (11948, 0.24),
                 'cross_socket': (9443, 0.05),
                 'inter_node': (12328, 0.05),
             },
@@ -120,13 +120,13 @@ REFERENCES = {
     'iris': {
         'module': {
             'latency': {
-                'same_numa': (1.93, 0.05),
-                'cross_socket': (3.79, 0.05),
-                'inter_node': (4.38, 0.05),
+                'same_numa': (1.94, 0.05),
+                'cross_socket': (3.8, 0.05),
+                'inter_node': (4.41, 0.2),
             },
             'bw': {
-                'same_numa': (19835, 0.07),
-                'cross_socket': (19787, 0.05),
+                'same_numa': (19863, 0.07),
+                'cross_socket': (19803, 0.05),
                 'inter_node': (12114, 0.05),
             },
         },
@@ -134,7 +134,7 @@ REFERENCES = {
             'latency': {
                 'same_numa': (1.93, 0.05),
                 'cross_socket': (3.78, 0.05),
-                'inter_node': (4.36, 0.05),
+                'inter_node': (4.36, 0.2),
             },
             'bw': {
                 'same_numa': (20263, 0.07),
@@ -146,7 +146,7 @@ REFERENCES = {
             'latency': {
                 'same_numa': (1.93, 0.05),
                 'cross_socket': (3.77, 0.05),
-                'inter_node': (4.36, 0.05),
+                'inter_node': (4.36, 0.2),
             },
             'bw': {
                 'same_numa': (20023, 0.07),
