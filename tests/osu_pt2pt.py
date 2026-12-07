@@ -280,6 +280,12 @@ class OSUPt2PtBase(rfm.RunOnlyRegressionTest):
         # core (ReFrame passes --cpus-per-task to both sbatch and srun).
         self.num_cpus_per_task = cpus_per_task
         self.job.launcher.options = [f'--cpu-bind=verbose,{bind}']
+        if self.placement == 'inter_node':
+            # Both nodes under the same InfiniBand leaf switch, so the
+            # network distance is always the same (one switch hop).
+            # Without it, latency depends on which pair Slurm picks:
+            # ~3.9 us same switch, ~4.5 us across the spine.
+            self.job.options += ['--switches=1@01:00:00']
 
         size = MESSAGE_SIZE[self.benchmark]
         self.executable_opts = ['-m', f'{size}:{size}']

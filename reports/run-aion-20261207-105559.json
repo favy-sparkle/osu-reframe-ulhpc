@@ -1,0 +1,392 @@
+{
+  "session_info": {
+    "data_version": "4.1",
+    "hostname": "aion-0130",
+    "uuid": "dcd35518-c44a-4ea7-8055-0d7739241f3b",
+    "time_start": "20261207T105600+0100",
+    "time_start_unix": 1796637360.410202,
+    "time_end": "20261207T105925+0100",
+    "time_end_unix": 1796637565.2677958,
+    "time_elapsed": 204.85759377479553,
+    "cmdline": "/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/bin/reframe -C config/ulhpc.py --system aion -c tests/osu_pt2pt.py --performance-report --report-file reports/run-aion-20261207-105559.json -r -n 'OSUModuleTest.*latency.*inter_node' --repeat 3",
+    "config_files": [
+      "<builtin>",
+      "config/ulhpc.py"
+    ],
+    "log_files": [
+      "/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log"
+    ],
+    "prefix_output": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output",
+    "prefix_stage": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage",
+    "user": "fgilbert",
+    "version": "4.8.4",
+    "workdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe",
+    "num_cases": 3,
+    "num_failures": 3,
+    "num_aborted": 0,
+    "num_skipped": 0
+  },
+  "runs": [
+    {
+      "num_cases": 3,
+      "num_failures": 3,
+      "num_aborted": 0,
+      "num_skipped": 0,
+      "run_index": 0,
+      "testcases": [
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": "performance",
+          "fail_reason": "performance error: failed to meet references: latency=4.51 us, expected 3.94 (l=-inf, u=4.3340000000000005)",
+          "filename": "/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/testgenerators.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-07T10:59:18+01:00",
+          "job_completion_time_unix": 1796637558.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "fail",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "dcd35518-c44a-4ea7-8055-0d7739241f3b",
+          "time_compile": 0.022820472717285156,
+          "time_performance": 0.013363838195800781,
+          "time_run": 200.88263297080994,
+          "time_sanity": 0.016669034957885742,
+          "time_setup": 0.0368647575378418,
+          "time_total": 201.07288455963135,
+          "uuid": "dcd35518-c44a-4ea7-8055-0d7739241f3b:0:0",
+          "fail_info": {
+            "exc_type": "PerformanceError",
+            "exc_value": "failed to meet references: latency=4.51 us, expected 3.94 (l=-inf, u=4.3340000000000005)",
+            "traceback": [
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/executors/__init__.py\", line 387, in _safe_call\n    return fn(*args, **kwargs)\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/hooks.py\", line 109, in _fn\n    func(obj, *args, **kwargs)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/pipeline.py\", line 2222, in performance\n    self.check_performance()\n    ~~~~~~~~~~~~~~~~~~~~~~^^\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/pipeline.py\", line 2419, in check_performance\n    raise PerformanceError(msg + '\\n\\t'.join(errors))\n"
+            ]
+          },
+          "fail_severe": false,
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0030",
+            "aion-0145"
+          ],
+          "job_submit_time": 1796637361.7553856,
+          "jobid": "16561808",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=0",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "b890c5dc",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=latency %placement=inter_node",
+          "num_cpus_per_task": 128,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 1,
+          "num_tasks_per_socket": null,
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_b890c5dc",
+          "perfvalues": {
+            "aion:batch:latency": [
+              4.51,
+              3.94,
+              null,
+              0.1,
+              "us",
+              "fail"
+            ]
+          },
+          "placement": "inter_node",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_b890c5dc",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_b890c5dc",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_12",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": "performance",
+          "fail_reason": "performance error: failed to meet references: latency=4.53 us, expected 3.94 (l=-inf, u=4.3340000000000005)",
+          "filename": "/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/testgenerators.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-07T10:59:21+01:00",
+          "job_completion_time_unix": 1796637561.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "fail",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "dcd35518-c44a-4ea7-8055-0d7739241f3b",
+          "time_compile": 0.022761821746826172,
+          "time_performance": 0.01290750503540039,
+          "time_run": 200.37782073020935,
+          "time_sanity": 0.015837430953979492,
+          "time_setup": 0.03304648399353027,
+          "time_total": 201.66013979911804,
+          "uuid": "dcd35518-c44a-4ea7-8055-0d7739241f3b:0:1",
+          "fail_info": {
+            "exc_type": "PerformanceError",
+            "exc_value": "failed to meet references: latency=4.53 us, expected 3.94 (l=-inf, u=4.3340000000000005)",
+            "traceback": [
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/executors/__init__.py\", line 387, in _safe_call\n    return fn(*args, **kwargs)\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/hooks.py\", line 109, in _fn\n    func(obj, *args, **kwargs)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/pipeline.py\", line 2222, in performance\n    self.check_performance()\n    ~~~~~~~~~~~~~~~~~~~~~~^^\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/pipeline.py\", line 2419, in check_performance\n    raise PerformanceError(msg + '\\n\\t'.join(errors))\n"
+            ]
+          },
+          "fail_severe": false,
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0030",
+            "aion-0145"
+          ],
+          "job_submit_time": 1796637362.499358,
+          "jobid": "16561809",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=1",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "819f990f",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=latency %placement=inter_node",
+          "num_cpus_per_task": 128,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 1,
+          "num_tasks_per_socket": null,
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_819f990f",
+          "perfvalues": {
+            "aion:batch:latency": [
+              4.53,
+              3.94,
+              null,
+              0.1,
+              "us",
+              "fail"
+            ]
+          },
+          "placement": "inter_node",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_819f990f",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_819f990f",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_13",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        },
+        {
+          "build_jobid": null,
+          "build_stderr": null,
+          "build_stdout": null,
+          "dependencies_actual": [],
+          "dependencies_conceptual": [],
+          "environ": "foss-2025a",
+          "fail_phase": "performance",
+          "fail_reason": "performance error: failed to meet references: latency=4.56 us, expected 3.94 (l=-inf, u=4.3340000000000005)",
+          "filename": "/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/testgenerators.py",
+          "fixture": false,
+          "job_completion_time": "2026-12-07T10:59:24+01:00",
+          "job_completion_time_unix": 1796637564.0,
+          "job_stderr": "rfm_job.err",
+          "job_stdout": "rfm_job.out",
+          "partition": "batch",
+          "result": "fail",
+          "run_index": 0,
+          "scheduler": "slurm",
+          "session_uuid": "dcd35518-c44a-4ea7-8055-0d7739241f3b",
+          "time_compile": 0.022760629653930664,
+          "time_performance": 0.01283574104309082,
+          "time_run": 202.74499464035034,
+          "time_sanity": 0.01603865623474121,
+          "time_setup": 0.03149747848510742,
+          "time_total": 204.70834970474243,
+          "uuid": "dcd35518-c44a-4ea7-8055-0d7739241f3b:0:2",
+          "fail_info": {
+            "exc_type": "PerformanceError",
+            "exc_value": "failed to meet references: latency=4.56 us, expected 3.94 (l=-inf, u=4.3340000000000005)",
+            "traceback": [
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/executors/__init__.py\", line 387, in _safe_call\n    return fn(*args, **kwargs)\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/hooks.py\", line 109, in _fn\n    func(obj, *args, **kwargs)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/pipeline.py\", line 2222, in performance\n    self.check_performance()\n    ~~~~~~~~~~~~~~~~~~~~~~^^\n",
+              "  File \"/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/core/pipeline.py\", line 2419, in check_performance\n    raise PerformanceError(msg + '\\n\\t'.join(errors))\n"
+            ]
+          },
+          "fail_severe": false,
+          "job_exitcode": 0,
+          "job_nodelist": [
+            "aion-0030",
+            "aion-0145"
+          ],
+          "job_submit_time": 1796637363.2386508,
+          "jobid": "16561810",
+          "system": "aion",
+          "benchmark": "latency",
+          "build_locally": true,
+          "build_time_limit": null,
+          "descr": "OSU pt2pt, prebuilt module",
+          "display_name": "OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=2",
+          "env_vars": {},
+          "exclusive_access": true,
+          "executable": "osu_latency",
+          "executable_opts": [
+            "-m",
+            "8192:8192"
+          ],
+          "expected_bin_prefix": "/opt/apps/",
+          "extra_resources": {},
+          "hashcode": "c08f65c3",
+          "keep_files": [],
+          "local": false,
+          "maintainers": [],
+          "max_pending_time": null,
+          "modules": [
+            "perf/OSU-Micro-Benchmarks/7.5-gompi-2025a"
+          ],
+          "name": "OSUModuleTest %benchmark=latency %placement=inter_node",
+          "num_cpus_per_task": 128,
+          "num_gpus_per_node": null,
+          "num_tasks": 2,
+          "num_tasks_per_core": null,
+          "num_tasks_per_node": 1,
+          "num_tasks_per_socket": null,
+          "outputdir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/output/aion/batch/foss-2025a/OSUModuleTest_c08f65c3",
+          "perfvalues": {
+            "aion:batch:latency": [
+              4.56,
+              3.94,
+              null,
+              0.1,
+              "us",
+              "fail"
+            ]
+          },
+          "placement": "inter_node",
+          "postbuild_cmds": [],
+          "postrun_cmds": [],
+          "prebuild_cmds": [],
+          "prefix": "/mnt/aiongpfs/users/fgilbert/osu-reframe/tests",
+          "prerun_cmds": [
+            "echo \"OSU binary: $(which osu_latency)\""
+          ],
+          "readonly_files": [],
+          "short_name": "OSUModuleTest_c08f65c3",
+          "source": "module",
+          "sourcepath": "",
+          "sourcesdir": null,
+          "stagedir": "/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_c08f65c3",
+          "strict_check": true,
+          "tags": [
+            "osu",
+            "pt2pt"
+          ],
+          "time_limit": 600.0,
+          "unique_name": "OSUModuleTest_14",
+          "use_multithreading": null,
+          "valid_prog_environs": [
+            "foss-2025a"
+          ],
+          "valid_systems": [
+            "aion:batch",
+            "iris:batch"
+          ],
+          "variables": {}
+        }
+      ]
+    }
+  ],
+  "restored_cases": []
+}

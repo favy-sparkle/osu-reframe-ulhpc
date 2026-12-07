@@ -1,0 +1,97 @@
+
+Lmod is automatically replacing "env/release/default" with "env/testing/2025a".
+
+[ReFrame Setup]
+  version:           4.8.4
+  command:           "/opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/bin/reframe -C config/ulhpc.py --system aion -c tests/osu_pt2pt.py --performance-report --report-file reports/run-aion-20261207-105559.json -r -n 'OSUModuleTest.*latency.*inter_node' --repeat 3"
+  launched by:       fgilbert@aion-0130
+  working directory: '/mnt/aiongpfs/users/fgilbert/osu-reframe'
+  settings files:    '<builtin>', 'config/ulhpc.py'
+  selected system:   'aion'
+  check search path: '/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py'
+  stage directory:   '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage'
+  output directory:  '/mnt/aiongpfs/users/fgilbert/osu-reframe/output'
+  log files:         '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
+  results database:  [off] '/home/users/fgilbert/.reframe/reports/results.db'
+
+[==========] Running 3 check(s)
+[==========] Started on Mon Dec  7 10:56:00 2026+0100
+
+[----------] start processing checks
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=0 /b890c5dc @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=1 /819f990f @aion:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=2 /c08f65c3 @aion:batch+foss-2025a
+[ [31m    FAIL[0m ] (1/3) OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=0 /b890c5dc @aion:batch+foss-2025a
+P: latency: 4.51 us (r:3.94, l:None, u:0.1)
+==> test failed during 'performance': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_b890c5dc'
+[ [31m    FAIL[0m ] (2/3) OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=1 /819f990f @aion:batch+foss-2025a
+P: latency: 4.53 us (r:3.94, l:None, u:0.1)
+==> test failed during 'performance': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_819f990f'
+[ [31m    FAIL[0m ] (3/3) OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=2 /c08f65c3 @aion:batch+foss-2025a
+P: latency: 4.56 us (r:3.94, l:None, u:0.1)
+==> test failed during 'performance': test staged in '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_c08f65c3'
+[----------] all spawned checks have finished
+
+[ [31m FAILED [0m ] Ran 3/3 test case(s) from 3 check(s) (3 failure(s), 0 skipped, 0 aborted)
+[==========] Finished on Mon Dec  7 10:59:25 2026+0100
+============================= SUMMARY OF FAILURES ==============================
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=0 (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/testgenerators.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_b890c5dc
+  * Node list: aion-[0030,0145]
+  * Job type: batch job (id=16561808)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: performance
+  * Rerun with '-n /b890c5dc -p foss-2025a --system aion -r'
+  * Reason: performance error: failed to meet references: latency=4.51 us, expected 3.94 (l=-inf, u=4.3340000000000005)
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=1 (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/testgenerators.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_819f990f
+  * Node list: aion-[0030,0145]
+  * Job type: batch job (id=16561809)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: performance
+  * Rerun with '-n /819f990f -p foss-2025a --system aion -r'
+  * Reason: performance error: failed to meet references: latency=4.53 us, expected 3.94 (l=-inf, u=4.3340000000000005)
+--------------------------------------------------------------------------------
+FAILURE INFO for OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=2 (run: 1/1)
+  * Description: OSU pt2pt, prebuilt module
+  * System partition: aion:batch
+  * Environment: foss-2025a
+  * Test file: /opt/apps/easybuild/releases/2025a/aion/epyc/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/lib/python3.13/site-packages/reframe/frontend/testgenerators.py
+  * Stage directory: /mnt/aiongpfs/users/fgilbert/osu-reframe/stage/aion/batch/foss-2025a/OSUModuleTest_c08f65c3
+  * Node list: aion-[0030,0145]
+  * Job type: batch job (id=16561810)
+  * Dependencies (conceptual): []
+  * Dependencies (actual): []
+  * Maintainers: []
+  * Failing phase: performance
+  * Rerun with '-n /c08f65c3 -p foss-2025a --system aion -r'
+  * Reason: performance error: failed to meet references: latency=4.56 us, expected 3.94 (l=-inf, u=4.3340000000000005)
+--------------------------------------------------------------------------------
+
+============================== PERFORMANCE REPORT ==============================
+
+┍━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━┯━━━━━━━━━━━┑
+│ name                                                   │ sysenv                │ job_nodelist     │ pvar    │ punit   │   pval │ presult   │
+┝━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━┿━━━━━━━━━━━┥
+│ OSUModuleTest %benchmark=latency %placement=inter_node │ aion:batch+foss-2025a │ aion-[0030,0145] │ latency │ us      │   4.51 │ fail      │
+├────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=inter_node │ aion:batch+foss-2025a │ aion-[0030,0145] │ latency │ us      │   4.53 │ fail      │
+├────────────────────────────────────────────────────────┼───────────────────────┼──────────────────┼─────────┼─────────┼────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=inter_node │ aion:batch+foss-2025a │ aion-[0030,0145] │ latency │ us      │   4.56 │ fail      │
+┕━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━┷━━━━━━━━━━━┙
+
+Log file(s) saved in '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
