@@ -103,20 +103,20 @@ its own tests. Builds run once per session on a compute node.
 Every job prints `OSU binary: <path>` and the sanity check verifies the
 path, so each result is guaranteed to come from the intended source.
 
-## Results (mean of repeated runs, all sources; Aion 19, Iris 17 runs per case)
+## Results (final test setup, 7-8 Dec 2026; mean of 18 runs per case, 6 per source)
 
 | Case | Aion | Iris |
 |---|---|---|
 | latency, same L3 | 0.58 µs | – |
-| latency, same NUMA | 2.25 µs | 1.93 µs |
+| latency, same NUMA | 2.25 µs | 1.94 µs |
 | latency, other NUMA | 2.32 µs | – |
-| latency, other socket | 3.77 µs | 3.78 µs |
-| latency, other node | 3.93 µs | 4.37 µs |
-| bandwidth, same L3 | 14 919 MB/s | – |
-| bandwidth, same NUMA | 12 037 MB/s | 20 016 MB/s |
-| bandwidth, other NUMA | 12 138 MB/s | – |
-| bandwidth, other socket | 9 412 MB/s | 19 830 MB/s |
-| bandwidth, other node | 12 328 MB/s | 12 115 MB/s |
+| latency, other socket | 3.78 µs | 3.78 µs |
+| latency, other node | 3.96 µs | 4.47 µs |
+| bandwidth, same L3 | 14 823 MB/s | – |
+| bandwidth, same NUMA | 12 028 MB/s | 19 861 MB/s |
+| bandwidth, other NUMA | 12 215 MB/s | – |
+| bandwidth, other socket | 9 673 MB/s | 19 810 MB/s |
+| bandwidth, other node | 12 328 MB/s | 12 117 MB/s |
 
 These match the typical Aion values given in the project description
 (~2.3 µs intra-node, ~3.9 µs inter-node, ~12 000 MB/s). The three binary
@@ -129,7 +129,9 @@ References are defined at the top of `tests/osu_pt2pt.py`, **per cluster,
 binary source, benchmark and placement**, as
 `placement: (value, tolerance)`:
 
-* value = mean of that source's repeated runs;
+* value = mean of that source's runs made with the final test setup
+  (since 7 Dec 2026, 16:35; earlier development runs stay in `perflogs/`
+  but are not used);
 * tolerance = max(5 %, 3 x CV), where the coefficient of variation is
   pooled over the three sources of the same case;
 * inter-node latency has a minimum tolerance of 20 %: it crosses the shared
@@ -138,9 +140,8 @@ binary source, benchmark and placement**, as
 * the check is one-sided: a test fails only on a degradation (latency
   above value x (1 + tol), bandwidth below value x (1 - tol)).
 
-`analyze_results.py` also replays every past measurement against the new
-references: 313 of 314 pass; the one failure is a genuine 6.17 µs anomaly
-on aion-0206 + aion-0330 (normal: 3.9 µs).
+`analyze_results.py` also replays the measurements against the new
+references: all 288 final-setup measurements pass.
 
 To regenerate them after new runs (e.g. after an MPI or firmware update):
 
@@ -148,9 +149,12 @@ To regenerate them after new runs (e.g. after an MPI or firmware update):
 sbatch submit.sh aion --repeat 3            # repeated runs (also on Iris)
 # then, on a compute node:
 module load env/testing/2025a vis/matplotlib/3.10.3-gfbf-2025a
-python3 scripts/analyze_results.py          # summary.csv, charts, suggested_references.txt
+python3 scripts/analyze_results.py --since 2026-12-07T16:35   # summary.csv, charts, suggested_references.txt
 python3 scripts/update_references.py        # copies the new references into the test
 ```
+
+After a system change, set `--since` to the start of the new runs so that
+only measurements of the new state are used.
 
 The values are expected to stay stable as long as the hardware, OpenMPI
 5.0.7, the pinning and the exclusive allocation stay the same. They should be
