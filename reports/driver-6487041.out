@@ -1,0 +1,380 @@
+
+Lmod is automatically replacing "env/release/default" with "env/testing/2025a".
+
+[ReFrame Setup]
+  version:           4.8.4
+  command:           '/opt/apps/easybuild/releases/2025a/iris/broadwell/rhel810-20260831/software/ReFrame/4.8.4-GCCcore-14.2.0/bin/reframe -C config/ulhpc.py --system iris -c tests/osu_pt2pt.py --performance-report --report-file reports/run-iris-20261207-182747.json -r --repeat 3'
+  launched by:       fgilbert@iris-084
+  working directory: '/mnt/aiongpfs/users/fgilbert/osu-reframe'
+  settings files:    '<builtin>', 'config/ulhpc.py'
+  selected system:   'iris'
+  check search path: '/mnt/aiongpfs/users/fgilbert/osu-reframe/tests/osu_pt2pt.py'
+  stage directory:   '/mnt/aiongpfs/users/fgilbert/osu-reframe/stage'
+  output directory:  '/mnt/aiongpfs/users/fgilbert/osu-reframe/output'
+  log files:         '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'
+  results database:  [off] '/home/users/fgilbert/.reframe/reports/results.db'
+
+[==========] Running 93 check(s)
+[==========] Started on Mon Dec  7 18:27:49 2026+0100
+
+[----------] start processing checks
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /9972d41f @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 1/93) OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /9972d41f @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /a9f7bf6d @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 2/93) OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /a9f7bf6d @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /ac03381e @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 3/93) OSUModuleTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /ac03381e @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_numa %.repeat_no=0 /64b98d72 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_numa %.repeat_no=1 /1c5495fe @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=same_numa %.repeat_no=2 /e4b8ad44 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /b6146009 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 4/93) OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /b6146009 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /ed9f01f2 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 5/93) OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /ed9f01f2 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /5c1bd0b6 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 6/93) OSUModuleTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /5c1bd0b6 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_socket %.repeat_no=0 /186a626f @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_socket %.repeat_no=1 /38a0e3c8 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=cross_socket %.repeat_no=2 /79e633c2 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=0 /b890c5dc @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=1 /819f990f @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=2 /c08f65c3 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /e83627ff @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 7/93) OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /e83627ff @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /971cd04a @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 8/93) OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /971cd04a @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /bd872ae2 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] ( 9/93) OSUModuleTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /bd872ae2 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_numa %.repeat_no=0 /0061fd8a @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_numa %.repeat_no=1 /56131d58 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=same_numa %.repeat_no=2 /59b4a484 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /fcb2a204 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (10/93) OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /fcb2a204 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /a74e1182 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (11/93) OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /a74e1182 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /b097c83d @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (12/93) OSUModuleTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /b097c83d @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket %.repeat_no=0 /56daefaa @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket %.repeat_no=1 /b28deafd @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=cross_socket %.repeat_no=2 /03d4b591 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node %.repeat_no=0 /9efeeb6b @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node %.repeat_no=1 /4d14bc7d @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUModuleTest %benchmark=bw %placement=inter_node %.repeat_no=2 /5884e8d9 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] fetch_osu ~iris /533cc9a4 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] build_osu_easybuild ~iris:batch+foss-2025a /7f59aa48 @iris:batch+foss-2025a
+[ [32m      OK[0m ] (13/93) fetch_osu ~iris /533cc9a4 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] build_osu_generic ~iris:batch+foss-2025a /4b898899 @iris:batch+foss-2025a
+[ [32m      OK[0m ] (14/93) build_osu_generic ~iris:batch+foss-2025a /4b898899 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /e1400bac @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (15/93) OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /e1400bac @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /57bc7608 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (16/93) OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /57bc7608 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /12cd119e @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (17/93) OSUGenericTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /12cd119e @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_numa %.repeat_no=0 /794cdc44 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_numa %.repeat_no=1 /9f04a052 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=same_numa %.repeat_no=2 /f5cdb261 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /8d037b55 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (18/93) OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /8d037b55 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /90466751 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (19/93) OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /90466751 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /0cceeae8 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (20/93) OSUGenericTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /0cceeae8 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_socket %.repeat_no=0 /161797be @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_socket %.repeat_no=1 /1761bcb6 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=cross_socket %.repeat_no=2 /3995b026 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=inter_node %.repeat_no=0 /4af2d9fb @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=inter_node %.repeat_no=1 /650fcf3c @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=latency %placement=inter_node %.repeat_no=2 /1538763b @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /7b01c5eb @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (21/93) OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /7b01c5eb @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /f29079a6 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (22/93) OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /f29079a6 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /2c20fa41 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (23/93) OSUGenericTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /2c20fa41 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_numa %.repeat_no=0 /b06110e4 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_numa %.repeat_no=1 /4aad6df1 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=same_numa %.repeat_no=2 /71712e11 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /fe434809 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (24/93) OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /fe434809 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /810aab7f @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (25/93) OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /810aab7f @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /21d9e7d2 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (26/93) OSUGenericTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /21d9e7d2 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_socket %.repeat_no=0 /01557b68 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_socket %.repeat_no=1 /d703cf45 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=cross_socket %.repeat_no=2 /c3c2f030 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=inter_node %.repeat_no=0 /f0a2985c @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=inter_node %.repeat_no=1 /8e13734d @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUGenericTest %benchmark=bw %placement=inter_node %.repeat_no=2 /a566fdda @iris:batch+foss-2025a
+[ [32m      OK[0m ] (27/93) OSUModuleTest %benchmark=latency %placement=same_numa %.repeat_no=0 /64b98d72 @iris:batch+foss-2025a
+P: latency: 1.93 us (r:1.94, l:None, u:0.05)
+[ [32m      OK[0m ] (28/93) OSUModuleTest %benchmark=latency %placement=same_numa %.repeat_no=1 /1c5495fe @iris:batch+foss-2025a
+P: latency: 1.93 us (r:1.94, l:None, u:0.05)
+[ [32m      OK[0m ] (29/93) OSUModuleTest %benchmark=latency %placement=same_numa %.repeat_no=2 /e4b8ad44 @iris:batch+foss-2025a
+P: latency: 1.92 us (r:1.94, l:None, u:0.05)
+[ [32m      OK[0m ] (30/93) OSUModuleTest %benchmark=latency %placement=cross_socket %.repeat_no=0 /186a626f @iris:batch+foss-2025a
+P: latency: 3.8 us (r:3.8, l:None, u:0.05)
+[ [32m      OK[0m ] (31/93) OSUModuleTest %benchmark=latency %placement=cross_socket %.repeat_no=1 /38a0e3c8 @iris:batch+foss-2025a
+P: latency: 3.76 us (r:3.8, l:None, u:0.05)
+[ [32m      OK[0m ] (32/93) build_osu_easybuild ~iris:batch+foss-2025a /7f59aa48 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /9fb35f7d @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (33/93) OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=0 /9fb35f7d @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /8232c50a @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (34/93) OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=1 /8232c50a @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /b2f3b365 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (35/93) OSUEasyBuildTest %benchmark=latency %placement=same_l3 %.repeat_no=2 /b2f3b365 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_numa %.repeat_no=0 /93710f2c @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_numa %.repeat_no=1 /42cc7404 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=same_numa %.repeat_no=2 /e73a9b28 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /f60a1101 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (36/93) OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=0 /f60a1101 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /69eaac27 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (37/93) OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=1 /69eaac27 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /376c04fa @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (38/93) OSUEasyBuildTest %benchmark=latency %placement=cross_numa %.repeat_no=2 /376c04fa @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_socket %.repeat_no=0 /56d19fd8 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_socket %.repeat_no=1 /6ce5c31a @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=cross_socket %.repeat_no=2 /459ba095 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=inter_node %.repeat_no=0 /cd4ef909 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=inter_node %.repeat_no=1 /ac834cdf @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=latency %placement=inter_node %.repeat_no=2 /6de3f70a @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /eeada843 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (39/93) OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=0 /eeada843 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /1fd2f9e6 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (40/93) OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=1 /1fd2f9e6 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /6603c488 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (41/93) OSUEasyBuildTest %benchmark=bw %placement=same_l3 %.repeat_no=2 /6603c488 @iris:batch+foss-2025a [placement 'same_l3' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_numa %.repeat_no=0 /c46d5188 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_numa %.repeat_no=1 /5ea20112 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=same_numa %.repeat_no=2 /dedee262 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /9f8d1e7e @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (42/93) OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=0 /9f8d1e7e @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /2f5a8df8 @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (43/93) OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=1 /2f5a8df8 @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /055675ce @iris:batch+foss-2025a
+[ [33m    SKIP[0m ] (44/93) OSUEasyBuildTest %benchmark=bw %placement=cross_numa %.repeat_no=2 /055675ce @iris:batch+foss-2025a [placement 'cross_numa' is not a distinct case on iris]
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_socket %.repeat_no=0 /48411bfe @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_socket %.repeat_no=1 /193dbfa9 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=cross_socket %.repeat_no=2 /2f8ee9fa @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=inter_node %.repeat_no=0 /19ddb910 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=inter_node %.repeat_no=1 /03ea2312 @iris:batch+foss-2025a
+[ [32mRUN     [0m ] OSUEasyBuildTest %benchmark=bw %placement=inter_node %.repeat_no=2 /b659d70f @iris:batch+foss-2025a
+[ [32m      OK[0m ] (45/93) OSUModuleTest %benchmark=latency %placement=cross_socket %.repeat_no=2 /79e633c2 @iris:batch+foss-2025a
+P: latency: 3.76 us (r:3.8, l:None, u:0.05)
+[ [32m      OK[0m ] (46/93) OSUModuleTest %benchmark=bw %placement=same_numa %.repeat_no=0 /0061fd8a @iris:batch+foss-2025a
+P: bw: 19731.15 MB/s (r:19863, l:-0.07, u:None)
+[ [32m      OK[0m ] (47/93) OSUModuleTest %benchmark=bw %placement=same_numa %.repeat_no=1 /56131d58 @iris:batch+foss-2025a
+P: bw: 19439.96 MB/s (r:19863, l:-0.07, u:None)
+[ [32m      OK[0m ] (48/93) OSUModuleTest %benchmark=bw %placement=same_numa %.repeat_no=2 /59b4a484 @iris:batch+foss-2025a
+P: bw: 19998.68 MB/s (r:19863, l:-0.07, u:None)
+[ [32m      OK[0m ] (49/93) OSUModuleTest %benchmark=bw %placement=cross_socket %.repeat_no=0 /56daefaa @iris:batch+foss-2025a
+P: bw: 19918.06 MB/s (r:19803, l:-0.05, u:None)
+[ [32m      OK[0m ] (50/93) OSUModuleTest %benchmark=bw %placement=cross_socket %.repeat_no=1 /b28deafd @iris:batch+foss-2025a
+P: bw: 19935.32 MB/s (r:19803, l:-0.05, u:None)
+[ [32m      OK[0m ] (51/93) OSUModuleTest %benchmark=bw %placement=cross_socket %.repeat_no=2 /03d4b591 @iris:batch+foss-2025a
+P: bw: 19207.43 MB/s (r:19803, l:-0.05, u:None)
+[ [32m      OK[0m ] (52/93) OSUGenericTest %benchmark=latency %placement=same_numa %.repeat_no=0 /794cdc44 @iris:batch+foss-2025a
+P: latency: 1.92 us (r:1.93, l:None, u:0.05)
+[ [32m      OK[0m ] (53/93) OSUGenericTest %benchmark=latency %placement=same_numa %.repeat_no=1 /9f04a052 @iris:batch+foss-2025a
+P: latency: 1.92 us (r:1.93, l:None, u:0.05)
+[ [32m      OK[0m ] (54/93) OSUGenericTest %benchmark=latency %placement=same_numa %.repeat_no=2 /f5cdb261 @iris:batch+foss-2025a
+P: latency: 1.92 us (r:1.93, l:None, u:0.05)
+[ [32m      OK[0m ] (55/93) OSUGenericTest %benchmark=latency %placement=cross_socket %.repeat_no=0 /161797be @iris:batch+foss-2025a
+P: latency: 3.82 us (r:3.78, l:None, u:0.05)
+[ [32m      OK[0m ] (56/93) OSUGenericTest %benchmark=latency %placement=cross_socket %.repeat_no=1 /1761bcb6 @iris:batch+foss-2025a
+P: latency: 3.77 us (r:3.78, l:None, u:0.05)
+[ [32m      OK[0m ] (57/93) OSUGenericTest %benchmark=latency %placement=cross_socket %.repeat_no=2 /3995b026 @iris:batch+foss-2025a
+P: latency: 3.75 us (r:3.78, l:None, u:0.05)
+[ [32m      OK[0m ] (58/93) OSUGenericTest %benchmark=bw %placement=same_numa %.repeat_no=0 /b06110e4 @iris:batch+foss-2025a
+P: bw: 20011.34 MB/s (r:20263, l:-0.07, u:None)
+[ [32m      OK[0m ] (59/93) OSUGenericTest %benchmark=bw %placement=same_numa %.repeat_no=1 /4aad6df1 @iris:batch+foss-2025a
+P: bw: 19141.94 MB/s (r:20263, l:-0.07, u:None)
+[ [32m      OK[0m ] (60/93) OSUGenericTest %benchmark=bw %placement=same_numa %.repeat_no=2 /71712e11 @iris:batch+foss-2025a
+P: bw: 19733.83 MB/s (r:20263, l:-0.07, u:None)
+[ [32m      OK[0m ] (61/93) OSUGenericTest %benchmark=bw %placement=cross_socket %.repeat_no=0 /01557b68 @iris:batch+foss-2025a
+P: bw: 19910.55 MB/s (r:19811, l:-0.05, u:None)
+[ [32m      OK[0m ] (62/93) OSUGenericTest %benchmark=bw %placement=cross_socket %.repeat_no=1 /d703cf45 @iris:batch+foss-2025a
+P: bw: 19911.41 MB/s (r:19811, l:-0.05, u:None)
+[ [32m      OK[0m ] (63/93) OSUGenericTest %benchmark=bw %placement=cross_socket %.repeat_no=2 /c3c2f030 @iris:batch+foss-2025a
+P: bw: 19655.7 MB/s (r:19811, l:-0.05, u:None)
+[ [32m      OK[0m ] (64/93) OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=0 /b890c5dc @iris:batch+foss-2025a
+P: latency: 4.38 us (r:4.41, l:None, u:0.2)
+[ [32m      OK[0m ] (65/93) OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=1 /819f990f @iris:batch+foss-2025a
+P: latency: 4.4 us (r:4.41, l:None, u:0.2)
+[ [32m      OK[0m ] (66/93) OSUEasyBuildTest %benchmark=latency %placement=same_numa %.repeat_no=0 /93710f2c @iris:batch+foss-2025a
+P: latency: 1.94 us (r:1.93, l:None, u:0.05)
+[ [32m      OK[0m ] (67/93) OSUModuleTest %benchmark=latency %placement=inter_node %.repeat_no=2 /c08f65c3 @iris:batch+foss-2025a
+P: latency: 4.39 us (r:4.41, l:None, u:0.2)
+[ [32m      OK[0m ] (68/93) OSUEasyBuildTest %benchmark=latency %placement=same_numa %.repeat_no=1 /42cc7404 @iris:batch+foss-2025a
+P: latency: 1.94 us (r:1.93, l:None, u:0.05)
+[ [32m      OK[0m ] (69/93) OSUModuleTest %benchmark=bw %placement=inter_node %.repeat_no=0 /9efeeb6b @iris:batch+foss-2025a
+P: bw: 12119.03 MB/s (r:12114, l:-0.05, u:None)
+[ [32m      OK[0m ] (70/93) OSUEasyBuildTest %benchmark=latency %placement=same_numa %.repeat_no=2 /e73a9b28 @iris:batch+foss-2025a
+P: latency: 1.93 us (r:1.93, l:None, u:0.05)
+[ [32m      OK[0m ] (71/93) OSUModuleTest %benchmark=bw %placement=inter_node %.repeat_no=1 /4d14bc7d @iris:batch+foss-2025a
+P: bw: 12110.54 MB/s (r:12114, l:-0.05, u:None)
+[ [32m      OK[0m ] (72/93) OSUModuleTest %benchmark=bw %placement=inter_node %.repeat_no=2 /5884e8d9 @iris:batch+foss-2025a
+P: bw: 12116.02 MB/s (r:12114, l:-0.05, u:None)
+[ [32m      OK[0m ] (73/93) OSUGenericTest %benchmark=latency %placement=inter_node %.repeat_no=0 /4af2d9fb @iris:batch+foss-2025a
+P: latency: 4.66 us (r:4.36, l:None, u:0.2)
+[ [32m      OK[0m ] (74/93) OSUEasyBuildTest %benchmark=latency %placement=cross_socket %.repeat_no=0 /56d19fd8 @iris:batch+foss-2025a
+P: latency: 3.75 us (r:3.77, l:None, u:0.05)
+[ [32m      OK[0m ] (75/93) OSUGenericTest %benchmark=latency %placement=inter_node %.repeat_no=1 /650fcf3c @iris:batch+foss-2025a
+P: latency: 4.41 us (r:4.36, l:None, u:0.2)
+[ [32m      OK[0m ] (76/93) OSUGenericTest %benchmark=latency %placement=inter_node %.repeat_no=2 /1538763b @iris:batch+foss-2025a
+P: latency: 4.33 us (r:4.36, l:None, u:0.2)
+[ [32m      OK[0m ] (77/93) OSUGenericTest %benchmark=bw %placement=inter_node %.repeat_no=0 /f0a2985c @iris:batch+foss-2025a
+P: bw: 12115.92 MB/s (r:12114, l:-0.05, u:None)
+[ [32m      OK[0m ] (78/93) OSUEasyBuildTest %benchmark=latency %placement=cross_socket %.repeat_no=1 /6ce5c31a @iris:batch+foss-2025a
+P: latency: 3.78 us (r:3.77, l:None, u:0.05)
+[ [32m      OK[0m ] (79/93) OSUGenericTest %benchmark=bw %placement=inter_node %.repeat_no=1 /8e13734d @iris:batch+foss-2025a
+P: bw: 12118.09 MB/s (r:12114, l:-0.05, u:None)
+[ [32m      OK[0m ] (80/93) OSUGenericTest %benchmark=bw %placement=inter_node %.repeat_no=2 /a566fdda @iris:batch+foss-2025a
+P: bw: 12113.33 MB/s (r:12114, l:-0.05, u:None)
+[ [32m      OK[0m ] (81/93) OSUEasyBuildTest %benchmark=latency %placement=cross_socket %.repeat_no=2 /459ba095 @iris:batch+foss-2025a
+P: latency: 3.77 us (r:3.77, l:None, u:0.05)
+[ [32m      OK[0m ] (82/93) OSUEasyBuildTest %benchmark=latency %placement=inter_node %.repeat_no=0 /cd4ef909 @iris:batch+foss-2025a
+P: latency: 4.33 us (r:4.36, l:None, u:0.2)
+[ [32m      OK[0m ] (83/93) OSUEasyBuildTest %benchmark=bw %placement=same_numa %.repeat_no=0 /c46d5188 @iris:batch+foss-2025a
+P: bw: 20350.51 MB/s (r:20023, l:-0.07, u:None)
+[ [32m      OK[0m ] (84/93) OSUEasyBuildTest %benchmark=latency %placement=inter_node %.repeat_no=1 /ac834cdf @iris:batch+foss-2025a
+P: latency: 4.37 us (r:4.36, l:None, u:0.2)
+[ [32m      OK[0m ] (85/93) OSUEasyBuildTest %benchmark=latency %placement=inter_node %.repeat_no=2 /6de3f70a @iris:batch+foss-2025a
+P: latency: 4.4 us (r:4.36, l:None, u:0.2)
+[ [32m      OK[0m ] (86/93) OSUEasyBuildTest %benchmark=bw %placement=same_numa %.repeat_no=1 /5ea20112 @iris:batch+foss-2025a
+P: bw: 20084.88 MB/s (r:20023, l:-0.07, u:None)
+[ [32m      OK[0m ] (87/93) OSUEasyBuildTest %benchmark=bw %placement=same_numa %.repeat_no=2 /dedee262 @iris:batch+foss-2025a
+P: bw: 20145.92 MB/s (r:20023, l:-0.07, u:None)
+[ [32m      OK[0m ] (88/93) OSUEasyBuildTest %benchmark=bw %placement=cross_socket %.repeat_no=0 /48411bfe @iris:batch+foss-2025a
+P: bw: 19496.6 MB/s (r:19907, l:-0.05, u:None)
+[ [32m      OK[0m ] (89/93) OSUEasyBuildTest %benchmark=bw %placement=cross_socket %.repeat_no=1 /193dbfa9 @iris:batch+foss-2025a
+P: bw: 19988.37 MB/s (r:19907, l:-0.05, u:None)
+[ [32m      OK[0m ] (90/93) OSUEasyBuildTest %benchmark=bw %placement=cross_socket %.repeat_no=2 /2f8ee9fa @iris:batch+foss-2025a
+P: bw: 20001.95 MB/s (r:19907, l:-0.05, u:None)
+[ [32m      OK[0m ] (91/93) OSUEasyBuildTest %benchmark=bw %placement=inter_node %.repeat_no=0 /19ddb910 @iris:batch+foss-2025a
+P: bw: 12117.64 MB/s (r:12117, l:-0.05, u:None)
+[ [32m      OK[0m ] (92/93) OSUEasyBuildTest %benchmark=bw %placement=inter_node %.repeat_no=1 /03ea2312 @iris:batch+foss-2025a
+P: bw: 12114.36 MB/s (r:12117, l:-0.05, u:None)
+[ [32m      OK[0m ] (93/93) OSUEasyBuildTest %benchmark=bw %placement=inter_node %.repeat_no=2 /b659d70f @iris:batch+foss-2025a
+P: bw: 12119.93 MB/s (r:12117, l:-0.05, u:None)
+[----------] all spawned checks have finished
+
+[ [32m PASSED [0m ] Ran 57/93 test case(s) from 93 check(s) (0 failure(s), 36 skipped, 0 aborted)
+[==========] Finished on Mon Dec  7 19:05:38 2026+0100
+
+============================== PERFORMANCE REPORT ==============================
+
+┍━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━━━┑
+│ name                                                        │ sysenv                │ job_nodelist   │ pvar    │ punit   │    pval │ presult   │
+┝━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━┿━━━━━━━━━━━┥
+│ OSUModuleTest %benchmark=latency %placement=same_numa       │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    1.93 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=same_numa       │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    1.93 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=same_numa       │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    1.92 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=cross_socket    │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │     3.8 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=cross_socket    │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    3.76 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=cross_socket    │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    3.76 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=inter_node      │ iris:batch+foss-2025a │ iris-[131,144] │ latency │ us      │    4.38 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=inter_node      │ iris:batch+foss-2025a │ iris-[131,144] │ latency │ us      │     4.4 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=latency %placement=inter_node      │ iris:batch+foss-2025a │ iris-[131,144] │ latency │ us      │    4.39 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=same_numa            │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 19731.2 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=same_numa            │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │   19440 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=same_numa            │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 19998.7 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=cross_socket         │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 19918.1 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=cross_socket         │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 19935.3 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=cross_socket         │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 19207.4 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=inter_node           │ iris:batch+foss-2025a │ iris-[131,144] │ bw      │ MB/s    │   12119 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=inter_node           │ iris:batch+foss-2025a │ iris-[131,134] │ bw      │ MB/s    │ 12110.5 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUModuleTest %benchmark=bw %placement=inter_node           │ iris:batch+foss-2025a │ iris-[154,159] │ bw      │ MB/s    │   12116 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=latency %placement=same_numa      │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    1.92 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=latency %placement=same_numa      │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    1.92 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=latency %placement=same_numa      │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    1.92 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=latency %placement=cross_socket   │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    3.82 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=latency %placement=cross_socket   │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    3.77 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=latency %placement=cross_socket   │ iris:batch+foss-2025a │ iris-131       │ latency │ us      │    3.75 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=latency %placement=inter_node     │ iris:batch+foss-2025a │ iris-[129,144] │ latency │ us      │    4.66 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=latency %placement=inter_node     │ iris:batch+foss-2025a │ iris-[131,134] │ latency │ us      │    4.41 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=latency %placement=inter_node     │ iris:batch+foss-2025a │ iris-[154,159] │ latency │ us      │    4.33 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=bw %placement=same_numa           │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 20011.3 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=bw %placement=same_numa           │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 19141.9 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=bw %placement=same_numa           │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 19733.8 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=bw %placement=cross_socket        │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 19910.5 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=bw %placement=cross_socket        │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 19911.4 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=bw %placement=cross_socket        │ iris:batch+foss-2025a │ iris-131       │ bw      │ MB/s    │ 19655.7 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=bw %placement=inter_node          │ iris:batch+foss-2025a │ iris-[129,144] │ bw      │ MB/s    │ 12115.9 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=bw %placement=inter_node          │ iris:batch+foss-2025a │ iris-[113,129] │ bw      │ MB/s    │ 12118.1 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUGenericTest %benchmark=bw %placement=inter_node          │ iris:batch+foss-2025a │ iris-[131,134] │ bw      │ MB/s    │ 12113.3 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=latency %placement=same_numa    │ iris:batch+foss-2025a │ iris-154       │ latency │ us      │    1.94 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=latency %placement=same_numa    │ iris:batch+foss-2025a │ iris-154       │ latency │ us      │    1.94 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=latency %placement=same_numa    │ iris:batch+foss-2025a │ iris-154       │ latency │ us      │    1.93 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=latency %placement=cross_socket │ iris:batch+foss-2025a │ iris-165       │ latency │ us      │    3.75 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=latency %placement=cross_socket │ iris:batch+foss-2025a │ iris-165       │ latency │ us      │    3.78 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=latency %placement=cross_socket │ iris:batch+foss-2025a │ iris-144       │ latency │ us      │    3.77 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=latency %placement=inter_node   │ iris:batch+foss-2025a │ iris-[154,159] │ latency │ us      │    4.33 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=latency %placement=inter_node   │ iris:batch+foss-2025a │ iris-[113,129] │ latency │ us      │    4.37 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=latency %placement=inter_node   │ iris:batch+foss-2025a │ iris-[131,134] │ latency │ us      │     4.4 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=bw %placement=same_numa         │ iris:batch+foss-2025a │ iris-165       │ bw      │ MB/s    │ 20350.5 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=bw %placement=same_numa         │ iris:batch+foss-2025a │ iris-144       │ bw      │ MB/s    │ 20084.9 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=bw %placement=same_numa         │ iris:batch+foss-2025a │ iris-154       │ bw      │ MB/s    │ 20145.9 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=bw %placement=cross_socket      │ iris:batch+foss-2025a │ iris-159       │ bw      │ MB/s    │ 19496.6 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=bw %placement=cross_socket      │ iris:batch+foss-2025a │ iris-165       │ bw      │ MB/s    │ 19988.4 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=bw %placement=cross_socket      │ iris:batch+foss-2025a │ iris-113       │ bw      │ MB/s    │   20002 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=bw %placement=inter_node        │ iris:batch+foss-2025a │ iris-[154,159] │ bw      │ MB/s    │ 12117.6 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=bw %placement=inter_node        │ iris:batch+foss-2025a │ iris-[154,159] │ bw      │ MB/s    │ 12114.4 │ pass      │
+├─────────────────────────────────────────────────────────────┼───────────────────────┼────────────────┼─────────┼─────────┼─────────┼───────────┤
+│ OSUEasyBuildTest %benchmark=bw %placement=inter_node        │ iris:batch+foss-2025a │ iris-[154,159] │ bw      │ MB/s    │ 12119.9 │ pass      │
+┕━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━━━┙
+
+Log file(s) saved in '/mnt/aiongpfs/users/fgilbert/osu-reframe/reframe.log'

@@ -22,6 +22,7 @@ import csv
 import glob
 import math
 import os
+import sys
 import statistics
 from collections import defaultdict
 
@@ -216,6 +217,13 @@ def suggest_references(rows):
 def main():
     os.makedirs(OUTDIR, exist_ok=True)
     rows = read_perflogs()
+    # Optional: only use measurements taken from this time on, e.g.
+    #   python3 scripts/analyze_results.py --since 2026-12-07T16:45
+    # so that all sources are compared under the same final test setup.
+    if '--since' in sys.argv:
+        since = sys.argv[sys.argv.index('--since') + 1]
+        rows = [r for r in rows if r['time'] >= since]
+        print(f'# using only measurements since {since}')
     if not rows:
         raise SystemExit('No measurements found under perflogs/')
     summary = summarise(rows)

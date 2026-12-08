@@ -2,105 +2,104 @@
 # value = mean of the runs of that binary source;
 # tolerance = max(5 %, 3 x CV), CV pooled over the 3 sources
 
-# aion  module    bw       same_l3       n=  8 mean=  14781.20 pooled cv= 2.95%  -> +/-9%
-# aion  module    bw       same_numa     n=  8 mean=  11933.72 pooled cv= 5.80%  -> +/-18%
-# aion  module    bw       cross_numa    n=  8 mean=  12053.02 pooled cv= 7.92%  -> +/-24%
-# aion  module    bw       cross_socket  n=  8 mean=   9441.50 pooled cv= 1.12%  -> +/-5%
-# aion  module    bw       inter_node    n=  8 mean=  12326.01 pooled cv= 0.03%  -> +/-5%
-# aion  module    latency  same_l3       n=  8 mean=      0.58 pooled cv= 1.42%  -> +/-5%
-# aion  module    latency  same_numa     n=  8 mean=      2.24 pooled cv= 0.42%  -> +/-5%
-# aion  module    latency  cross_numa    n=  8 mean=      2.32 pooled cv= 0.49%  -> +/-5%
-# aion  module    latency  cross_socket  n=  8 mean=      3.77 pooled cv= 0.31%  -> +/-5%
-# aion  module    latency  inter_node    n= 14 mean=      4.23 pooled cv=11.75%  -> +/-36%
-# aion  generic   bw       same_l3       n=  6 mean=  15236.43 pooled cv= 2.95%  -> +/-9%
-# aion  generic   bw       same_numa     n=  6 mean=  12031.84 pooled cv= 5.80%  -> +/-18%
-# aion  generic   bw       cross_numa    n=  6 mean=  12437.40 pooled cv= 7.92%  -> +/-24%
-# aion  generic   bw       cross_socket  n=  6 mean=   9387.18 pooled cv= 1.12%  -> +/-5%
-# aion  generic   bw       inter_node    n=  6 mean=  12328.17 pooled cv= 0.03%  -> +/-5%
-# aion  generic   latency  same_l3       n=  6 mean=      0.59 pooled cv= 1.42%  -> +/-5%
-# aion  generic   latency  same_numa     n=  6 mean=      2.26 pooled cv= 0.42%  -> +/-5%
-# aion  generic   latency  cross_numa    n=  6 mean=      2.32 pooled cv= 0.49%  -> +/-5%
-# aion  generic   latency  cross_socket  n=  6 mean=      3.77 pooled cv= 0.31%  -> +/-5%
-# aion  generic   latency  inter_node    n=  6 mean=      3.96 pooled cv=11.75%  -> +/-36%
-# aion  easybuild bw       same_l3       n=  6 mean=  14762.19 pooled cv= 2.95%  -> +/-9%
-# aion  easybuild bw       same_numa     n=  6 mean=  12129.66 pooled cv= 5.80%  -> +/-18%
-# aion  easybuild bw       cross_numa    n=  6 mean=  11948.48 pooled cv= 7.92%  -> +/-24%
-# aion  easybuild bw       cross_socket  n=  6 mean=   9442.74 pooled cv= 1.12%  -> +/-5%
-# aion  easybuild bw       inter_node    n=  6 mean=  12328.32 pooled cv= 0.03%  -> +/-5%
-# aion  easybuild latency  same_l3       n=  6 mean=      0.57 pooled cv= 1.42%  -> +/-5%
-# aion  easybuild latency  same_numa     n=  6 mean=      2.25 pooled cv= 0.42%  -> +/-5%
-# aion  easybuild latency  cross_numa    n=  6 mean=      2.33 pooled cv= 0.49%  -> +/-5%
-# aion  easybuild latency  cross_socket  n=  6 mean=      3.78 pooled cv= 0.31%  -> +/-5%
-# aion  easybuild latency  inter_node    n=  6 mean=      3.89 pooled cv=11.75%  -> +/-36%
-# iris  module    bw       same_numa     n=  8 mean=  19863.29 pooled cv= 2.16%  -> +/-7%
-# iris  module    bw       cross_socket  n=  8 mean=  19803.16 pooled cv= 1.22%  -> +/-5%
-# iris  module    bw       inter_node    n=  8 mean=  12113.74 pooled cv= 0.05%  -> +/-5%
-# iris  module    latency  same_numa     n=  8 mean=      1.94 pooled cv= 0.81%  -> +/-5%
-# iris  module    latency  cross_socket  n=  8 mean=      3.80 pooled cv= 0.96%  -> +/-5%
-# iris  module    latency  inter_node    n=  8 mean=      4.41 pooled cv= 1.54%  -> +/-20%
-# iris  generic   bw       same_numa     n=  5 mean=  20263.08 pooled cv= 2.16%  -> +/-7%
-# iris  generic   bw       cross_socket  n=  5 mean=  19811.21 pooled cv= 1.22%  -> +/-5%
-# iris  generic   bw       inter_node    n=  5 mean=  12113.71 pooled cv= 0.05%  -> +/-5%
-# iris  generic   latency  same_numa     n=  5 mean=      1.93 pooled cv= 0.81%  -> +/-5%
-# iris  generic   latency  cross_socket  n=  5 mean=      3.78 pooled cv= 0.96%  -> +/-5%
-# iris  generic   latency  inter_node    n=  5 mean=      4.36 pooled cv= 1.54%  -> +/-20%
-# iris  easybuild bw       same_numa     n=  5 mean=  20022.69 pooled cv= 2.16%  -> +/-7%
-# iris  easybuild bw       cross_socket  n=  5 mean=  19907.35 pooled cv= 1.22%  -> +/-5%
-# iris  easybuild bw       inter_node    n=  5 mean=  12116.75 pooled cv= 0.05%  -> +/-5%
-# iris  easybuild latency  same_numa     n=  5 mean=      1.93 pooled cv= 0.81%  -> +/-5%
-# iris  easybuild latency  cross_socket  n=  5 mean=      3.77 pooled cv= 0.96%  -> +/-5%
-# iris  easybuild latency  inter_node    n=  5 mean=      4.36 pooled cv= 1.54%  -> +/-20%
+# aion  module    bw       same_l3       n=  3 mean=  14951.60 pooled cv= 2.80%  -> +/-9%
+# aion  module    bw       same_numa     n=  3 mean=  12238.07 pooled cv=10.43%  -> +/-32%
+# aion  module    bw       cross_numa    n=  3 mean=  11476.80 pooled cv=10.46%  -> +/-32%
+# aion  module    bw       cross_socket  n=  3 mean=   9719.25 pooled cv= 7.33%  -> +/-22%
+# aion  module    bw       inter_node    n=  3 mean=  12328.29 pooled cv= 0.00%  -> +/-5%
+# aion  module    latency  same_l3       n=  3 mean=      0.58 pooled cv= 2.77%  -> +/-9%
+# aion  module    latency  same_numa     n=  3 mean=      2.26 pooled cv= 0.55%  -> +/-5%
+# aion  module    latency  cross_numa    n=  3 mean=      2.33 pooled cv= 0.29%  -> +/-5%
+# aion  module    latency  cross_socket  n=  3 mean=      3.78 pooled cv= 0.28%  -> +/-5%
+# aion  module    latency  inter_node    n=  3 mean=      4.06 pooled cv= 4.22%  -> +/-20%
+# aion  generic   bw       same_l3       n=  3 mean=  14520.58 pooled cv= 2.80%  -> +/-9%
+# aion  generic   bw       same_numa     n=  3 mean=  11406.85 pooled cv=10.43%  -> +/-32%
+# aion  generic   bw       cross_numa    n=  3 mean=  12753.35 pooled cv=10.46%  -> +/-32%
+# aion  generic   bw       cross_socket  n=  3 mean=   9469.48 pooled cv= 7.33%  -> +/-22%
+# aion  generic   bw       inter_node    n=  3 mean=  12328.11 pooled cv= 0.00%  -> +/-5%
+# aion  generic   latency  same_l3       n=  3 mean=      0.59 pooled cv= 2.77%  -> +/-9%
+# aion  generic   latency  same_numa     n=  3 mean=      2.28 pooled cv= 0.55%  -> +/-5%
+# aion  generic   latency  cross_numa    n=  3 mean=      2.32 pooled cv= 0.29%  -> +/-5%
+# aion  generic   latency  cross_socket  n=  3 mean=      3.77 pooled cv= 0.28%  -> +/-5%
+# aion  generic   latency  inter_node    n=  3 mean=      4.03 pooled cv= 4.22%  -> +/-20%
+# aion  easybuild bw       same_l3       n=  6 mean=  14830.13 pooled cv= 2.80%  -> +/-9%
+# aion  easybuild bw       same_numa     n=  6 mean=  12541.91 pooled cv=10.43%  -> +/-32%
+# aion  easybuild bw       cross_numa    n=  6 mean=  11824.00 pooled cv=10.46%  -> +/-32%
+# aion  easybuild bw       cross_socket  n=  6 mean=   9658.62 pooled cv= 7.33%  -> +/-22%
+# aion  easybuild bw       inter_node    n=  6 mean=  12328.25 pooled cv= 0.00%  -> +/-5%
+# aion  easybuild latency  same_l3       n=  6 mean=      0.58 pooled cv= 2.77%  -> +/-9%
+# aion  easybuild latency  same_numa     n=  6 mean=      2.25 pooled cv= 0.55%  -> +/-5%
+# aion  easybuild latency  cross_numa    n=  6 mean=      2.32 pooled cv= 0.29%  -> +/-5%
+# aion  easybuild latency  cross_socket  n=  6 mean=      3.79 pooled cv= 0.28%  -> +/-5%
+# aion  easybuild latency  inter_node    n=  6 mean=      3.94 pooled cv= 4.22%  -> +/-20%
+# iris  module    bw       same_numa     n=  6 mean=  19844.00 pooled cv= 1.42%  -> +/-5%
+# iris  module    bw       cross_socket  n=  6 mean=  19825.99 pooled cv= 1.04%  -> +/-5%
+# iris  module    bw       inter_node    n=  6 mean=  12112.03 pooled cv= 0.07%  -> +/-5%
+# iris  module    latency  same_numa     n=  6 mean=      1.94 pooled cv= 0.76%  -> +/-5%
+# iris  module    latency  cross_socket  n=  6 mean=      3.79 pooled cv= 0.73%  -> +/-5%
+# iris  module    latency  inter_node    n=  6 mean=      4.50 pooled cv= 2.98%  -> +/-20%
+# iris  generic   bw       same_numa     n=  6 mean=  19704.81 pooled cv= 1.42%  -> +/-5%
+# iris  generic   bw       cross_socket  n=  6 mean=  19820.01 pooled cv= 1.04%  -> +/-5%
+# iris  generic   bw       inter_node    n=  6 mean=  12119.24 pooled cv= 0.07%  -> +/-5%
+# iris  generic   latency  same_numa     n=  6 mean=      1.93 pooled cv= 0.76%  -> +/-5%
+# iris  generic   latency  cross_socket  n=  6 mean=      3.79 pooled cv= 0.73%  -> +/-5%
+# iris  generic   latency  inter_node    n=  6 mean=      4.55 pooled cv= 2.98%  -> +/-20%
+# iris  easybuild bw       same_numa     n=  6 mean=  20034.67 pooled cv= 1.42%  -> +/-5%
+# iris  easybuild bw       cross_socket  n=  6 mean=  19783.92 pooled cv= 1.04%  -> +/-5%
+# iris  easybuild bw       inter_node    n=  6 mean=  12118.97 pooled cv= 0.07%  -> +/-5%
+# iris  easybuild latency  same_numa     n=  6 mean=      1.94 pooled cv= 0.76%  -> +/-5%
+# iris  easybuild latency  cross_socket  n=  6 mean=      3.77 pooled cv= 0.73%  -> +/-5%
+# iris  easybuild latency  inter_node    n=  6 mean=      4.35 pooled cv= 2.98%  -> +/-20%
 
-# replay check: 313 of 314 past measurements pass these references (one-sided)
-#   would fail: aion module latency inter_node 6.17 on aion-0206,aion-0330
+# replay check: 228 of 228 past measurements pass these references (one-sided)
 
 REFERENCES = {
     'aion': {
         'module': {
             'latency': {
-                'same_l3': (0.58, 0.05),
-                'same_numa': (2.24, 0.05),
-                'cross_numa': (2.32, 0.05),
-                'cross_socket': (3.77, 0.05),
-                'inter_node': (4.23, 0.36),
+                'same_l3': (0.58, 0.09),
+                'same_numa': (2.26, 0.05),
+                'cross_numa': (2.33, 0.05),
+                'cross_socket': (3.78, 0.05),
+                'inter_node': (4.06, 0.2),
             },
             'bw': {
-                'same_l3': (14781, 0.09),
-                'same_numa': (11934, 0.18),
-                'cross_numa': (12053, 0.24),
-                'cross_socket': (9442, 0.05),
-                'inter_node': (12326, 0.05),
+                'same_l3': (14952, 0.09),
+                'same_numa': (12238, 0.32),
+                'cross_numa': (11477, 0.32),
+                'cross_socket': (9719, 0.22),
+                'inter_node': (12328, 0.05),
             },
         },
         'generic': {
             'latency': {
-                'same_l3': (0.59, 0.05),
-                'same_numa': (2.26, 0.05),
+                'same_l3': (0.59, 0.09),
+                'same_numa': (2.28, 0.05),
                 'cross_numa': (2.32, 0.05),
                 'cross_socket': (3.77, 0.05),
-                'inter_node': (3.96, 0.36),
+                'inter_node': (4.03, 0.2),
             },
             'bw': {
-                'same_l3': (15236, 0.09),
-                'same_numa': (12032, 0.18),
-                'cross_numa': (12437, 0.24),
-                'cross_socket': (9387, 0.05),
+                'same_l3': (14521, 0.09),
+                'same_numa': (11407, 0.32),
+                'cross_numa': (12753, 0.32),
+                'cross_socket': (9469, 0.22),
                 'inter_node': (12328, 0.05),
             },
         },
         'easybuild': {
             'latency': {
-                'same_l3': (0.57, 0.05),
+                'same_l3': (0.58, 0.09),
                 'same_numa': (2.25, 0.05),
-                'cross_numa': (2.33, 0.05),
-                'cross_socket': (3.78, 0.05),
-                'inter_node': (3.89, 0.36),
+                'cross_numa': (2.32, 0.05),
+                'cross_socket': (3.79, 0.05),
+                'inter_node': (3.94, 0.2),
             },
             'bw': {
-                'same_l3': (14762, 0.09),
-                'same_numa': (12130, 0.18),
-                'cross_numa': (11948, 0.24),
-                'cross_socket': (9443, 0.05),
+                'same_l3': (14830, 0.09),
+                'same_numa': (12542, 0.32),
+                'cross_numa': (11824, 0.32),
+                'cross_socket': (9659, 0.22),
                 'inter_node': (12328, 0.05),
             },
         },
@@ -109,37 +108,37 @@ REFERENCES = {
         'module': {
             'latency': {
                 'same_numa': (1.94, 0.05),
-                'cross_socket': (3.8, 0.05),
-                'inter_node': (4.41, 0.2),
+                'cross_socket': (3.79, 0.05),
+                'inter_node': (4.5, 0.2),
             },
             'bw': {
-                'same_numa': (19863, 0.07),
-                'cross_socket': (19803, 0.05),
-                'inter_node': (12114, 0.05),
+                'same_numa': (19844, 0.05),
+                'cross_socket': (19826, 0.05),
+                'inter_node': (12112, 0.05),
             },
         },
         'generic': {
             'latency': {
                 'same_numa': (1.93, 0.05),
-                'cross_socket': (3.78, 0.05),
-                'inter_node': (4.36, 0.2),
+                'cross_socket': (3.79, 0.05),
+                'inter_node': (4.55, 0.2),
             },
             'bw': {
-                'same_numa': (20263, 0.07),
-                'cross_socket': (19811, 0.05),
-                'inter_node': (12114, 0.05),
+                'same_numa': (19705, 0.05),
+                'cross_socket': (19820, 0.05),
+                'inter_node': (12119, 0.05),
             },
         },
         'easybuild': {
             'latency': {
-                'same_numa': (1.93, 0.05),
+                'same_numa': (1.94, 0.05),
                 'cross_socket': (3.77, 0.05),
-                'inter_node': (4.36, 0.2),
+                'inter_node': (4.35, 0.2),
             },
             'bw': {
-                'same_numa': (20023, 0.07),
-                'cross_socket': (19907, 0.05),
-                'inter_node': (12117, 0.05),
+                'same_numa': (20035, 0.05),
+                'cross_socket': (19784, 0.05),
+                'inter_node': (12119, 0.05),
             },
         },
     },
