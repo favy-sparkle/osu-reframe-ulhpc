@@ -6,7 +6,7 @@ MPI ranks placed at different distances in the machine, using OSU
 Micro-Benchmarks **7.5** obtained in three ways (generic compilation,
 EasyBuild, existing module), all with `foss/2025a` from `env/testing/2025a`.
 
-## Quick start (reproducing our results)
+## Quick start (reproducing the results)
 
 From an access node of the cluster you want to test:
 
@@ -65,7 +65,7 @@ Interactively, from inside an allocation:
 
 ### Placements (core pairs, chosen from hwloc `lstopo` and `lscpu`)
 
-The topology output we used is saved in `topology/`.
+The topology output used is saved in `topology/`.
 
 | Placement | Aion cores | Iris cores | Path between the ranks |
 |---|---|---|---|
